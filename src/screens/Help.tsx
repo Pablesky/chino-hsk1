@@ -1,5 +1,4 @@
 import { TopBar, VoiceSteps, Pinyin } from '../components/ui';
-import { COURSES } from '../lib/data';
 
 export function Help() {
   return (
@@ -22,15 +21,8 @@ export function Help() {
         </ul>
       </div>
       <div class="card">
-        <h2>Cómo funcionan los repasos</h2>
-        <p class="small">Usamos <b>FSRS</b>, un algoritmo de repetición espaciada: cada tarjeta vuelve justo antes de que la olvides. Responde con sinceridad:</p>
-        <ul class="small">
-          <li><b>Otra vez</b>: no lo sabías. Vuelve en unos minutos.</li>
-          <li><b>Difícil</b>: lo sabías, pero te costó.</li>
-          <li><b>Bien</b>: lo sabías.</li>
-          <li><b>Fácil</b>: demasiado fácil; tardará más en volver.</li>
-        </ul>
-        <p class="small">Cada palabra tiene hasta tres tarjetas: hanzi → significado, significado → hanzi y audio → significado (puedes desactivarlas en Ajustes).</p>
+        <h2>El método</h2>
+        <p class="small">Lecciones cortas, repasos automáticos y explicaciones inmediatas. Lo explicamos en <a href="#/como-funciona">¿Cómo funciona?</a></p>
       </div>
       <div class="card">
         <h2>Si no se oye la voz en chino</h2>
@@ -45,9 +37,8 @@ export function Help() {
         </ol>
       </div>
       <div class="card">
-        <h2>Cursos</h2>
-        <ul class="small">{COURSES.map((c) => <li key={c.id}><b>{c.name}</b>: {c.description} {c.wordIds.length} entradas, {c.chars.length} caracteres.</li>)}</ul>
-        <p class="small">Desde el 13 de diciembre de 2026 los exámenes HSK usan el formato HSK 3.0. Si tu academia sigue el libro HSK Standard Course 1, el curso de 150 palabras es el que coincide con tus clases.</p>
+        <h2>El curso</h2>
+        <p class="small">Las 15 unidades siguen el orden y el vocabulario de las lecciones de <i>HSK Standard Course 1</i> (las 150 palabras del HSK 2.0, nivel 1). Las frases, explicaciones y diálogos son originales. Desde el 13 de diciembre de 2026 el examen oficial usa el HSK 3.0 (nivel 1 con unas 300 palabras); las unidades extra de esas palabras llegarán más adelante.</p>
       </div>
       <div class="card">
         <h2>Privacidad</h2>

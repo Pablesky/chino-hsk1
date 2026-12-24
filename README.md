@@ -2,31 +2,29 @@
 
 Aplicación web instalable (PWA) en español para aprender chino mandarín de nivel **HSK1**: vocabulario con repetición espaciada, escritura de caracteres, pronunciación y tonos, conversación y diálogos. Se instala en Android desde Chrome como una app más y funciona **sin conexión**. Tu progreso se guarda solo en el móvil.
 
-## Qué hace
+## Qué hace (versión 2: curso guiado)
 
-- **Inicio**: objetivo diario, racha de días, tarjetas pendientes y un botón grande «Estudiar ahora».
-- **Vocabulario** con repetición espaciada (algoritmo FSRS): tarjetas hanzi → significado, significado → hanzi y audio → significado. La respuesta muestra el pinyin con un color por tono (paleta apta para daltonismo), el significado en español, una frase de ejemplo y botones de audio normal y lento. Notas: Otra vez / Difícil / Bien / Fácil. Palabras nuevas por día configurables.
-- **Caracteres**: animación del orden de los trazos y ejercicio de escribir con el dedo (con pistas tras 2 fallos; la página no se desplaza mientras dibujas), y las palabras que usan cada carácter.
-- **Pronunciación**: tabla de pinyin por iniciales con consejos para hispanohablantes y un entrenador de tonos (grupos mínimos como 妈麻马骂, sílabas al azar y la segunda sílaba de palabras reales, incluido el tono neutro).
-- **Hablar**: di la palabra o la frase y el reconocimiento de voz de Chrome te dice qué ha oído (con pinyin); y *shadowing*: escucha el modelo, grábate y compara.
-- **Diálogos**: 9 conversaciones cortas originales (saludos, números, fecha y hora, familia, restaurante, compras, tiempo, direcciones, clase). Toca una palabra para ver su pinyin y significado.
-- **Mis palabras de clase**: añade el vocabulario de tus clases (pinyin automático y editable, significado, etiqueta por lección o fecha). Entran en los mismos repasos.
-- **Progreso**: estadísticas, palabras aprendidas, aciertos; exportar e importar copia de seguridad en JSON; reiniciar.
-- **Enlace a mi academia**: opcional, se rellena en Ajustes desde el móvil (vacío por defecto).
+La app funciona como un curso con camino de unidades: la abres y te dice qué toca. Sin autoevaluarte, sin decidir nada.
 
-### Cursos
+- **Camino (Aprender)**: unidad 0 de pinyin y tonos y 15 unidades que siguen el orden y el vocabulario de las 15 lecciones de *HSK Standard Course 1* (las 150 palabras del HSK 2.0, nivel 1). Cada unidad tiene 3 o 4 lecciones cortas (3–5 minutos, 8–16 ejercicios), una lección de diálogo y escritura, y un repaso de la unidad. Siempre hay un único botón «Empezar».
+- **Ejercicios**: palabra nueva (hanzi, pinyin, significado y audio), elegir el significado o el hanzi, escuchar y elegir, unir parejas (hanzi–significado, hanzi–pinyin, audio–hanzi), formar frases con fichas (español→chino, chino→español y dictado), completar huecos de gramática, elegir el tono o el pinyin, escribir el carácter con el dedo (calcando y luego de memoria, con Hanzi Writer), decir la frase en voz alta (reconocimiento de voz, con «Ahora no puedo hablar») y diálogos con preguntas.
+- **Corrección al momento**: banner verde o rojo con la solución y el porqué, sonidos (WebAudio) y vibración. Lo que fallas se repite al final de la lección. Cualquier palabra china se puede tocar para ver pinyin y significado.
+- **Gramática**: 41 puntos explicados en español con una tarjeta breve antes de practicarlos.
+- **Motivación**: XP por lección, objetivo diario en XP, racha y resumen final (XP, aciertos, tiempo y palabras nuevas). No hay vidas.
+- **Repaso automático**: cada respuesta actualiza la memoria de cada palabra con FSRS. «Repasar» pregunta las palabras vencidas y las más débiles.
+- **Practicar**: Repasar, Escuchar, Hablar, Caracteres, Tonos (entrenador con grupos mínimos), Tabla de pinyin, Diálogos, y Hablar libre y *shadowing*.
+- **Más**: ¿Cómo funciona?, Mis palabras de clase (entran en los repasos), Progreso y copias de seguridad, Ajustes (pinyin siempre, solo en palabras nuevas o nunca; objetivo diario; sonido; vibración; voz; **Enlace a mi academia**, vacío por defecto) y Ayuda.
+- **Tutorial**: cuatro pantallas al empezar, la pregunta «¿Empiezas de cero o ya vas por alguna lección del libro?» (con prueba rápida opcional) y avisos de ayuda en la primera lección.
 
-| Curso | Palabras | Caracteres | Frases de ejemplo |
-|---|---|---|---|
-| HSK1 · 150 palabras (HSK 2.0, nivel 1) — **por defecto** | 150 | 178 | 271 (todas las palabras tienen frase) |
-| HSK 3.0 · nivel 1 · 300 palabras (programa del examen 2025) | 294 entradas | 248 | 415 (todas tienen frase) |
-| HSK 3.0 · nivel 1 · 500 palabras (estándar 2021) | 506 entradas | 300 | 620 (todas tienen frase) |
-
-Desde el **13 de diciembre de 2026** los exámenes HSK usan el formato HSK 3.0, cuyo nivel 1 sigue el programa de 2025 (unas 300 palabras). Se mantiene por defecto el curso de 150 palabras porque es el que siguen los libros de academia como *HSK Standard Course 1*; se cambia en **Ajustes > Curso**.
+El método y sus fuentes están en [docs/METODO.md](docs/METODO.md). Todas las frases, explicaciones, ejercicios y diálogos son originales, con personajes propios (安娜, 小明 y 李老师). Del libro solo se usa qué palabras van en cada lección. El contenido está en `data/course.mjs`. Al compilar se comprueba que cada frase use solo palabras ya enseñadas y que el pinyin pase las comprobaciones.
 
 ### Convención de pinyin
 
 Tonos de diccionario, salvo **一 y 不**, que se escriben con su cambio de tono (bú kèqi, yí gè, yìqǐ), como en los libros de texto. El cambio del tercer tono (nǐ hǎo → «ní hǎo») no se escribe. Se explica en la pantalla **Ayuda**.
+
+### Del v1 al v2
+
+El progreso de las tarjetas de la versión 1 no se traslada, porque eran tarjetas que se puntuaban a mano y no encajan con el curso guiado. Se conservan las palabras de clase, los caracteres escritos, las estadísticas de tonos y de habla, la velocidad de la voz y el enlace a la academia.
 
 ## Ejecutarla en local
 
@@ -38,16 +36,16 @@ npm run dev        # servidor de desarrollo en http://localhost:5173
 npm run build      # genera los datos y la app en dist/
 npm run preview    # sirve dist/ en http://localhost:4173 (con service worker)
 npm test           # pruebas unitarias (Vitest)
-npx playwright install chromium && npm run e2e   # prueba de extremo a extremo a 412×915
+npx playwright install chromium && npm run e2e   # prueba de extremo a extremo a 412×915 (capturas en docs/screenshots-v2/)
 ```
 
 `npm run build` ejecuta antes `scripts/build-data.mjs`, que lee `data/*.txt` y las listas de `data/source/`, valida todo el pinyin con pinyin-pro y genera `src/data/gen/` y `public/strokes.json`.
 
-## Instalarla en Android (cuando esté publicada)
+## Instalarla en Android
 
-1. Abre la dirección de la app en **Chrome** en el móvil.
+1. Abre **https://pablesky.github.io/chino-hsk1/** en **Chrome** en el móvil.
 2. Toca el menú **⋮** (arriba a la derecha) y luego **Instalar aplicación** (en algunas versiones, «Añadir a pantalla de inicio» > Instalar).
-3. Abre **Chino HSK1** desde el icono. La primera vez descarga todo; después funciona sin conexión.
+3. Abre **Chino HSK1** desde el icono. La primera vez descarga todo; después funciona sin conexión. Cuando haya una versión nueva, al abrir la app aparece «Hay una versión nueva» > **Actualizar**.
 
 Si no se oye la voz en chino: **Ajustes** del móvil > busca **Texto a voz** (Sistema > Idiomas > Salida de texto a voz) > motor **Servicios de voz de Google** > rueda ⚙️ > **Instalar datos de voz** > **Chino (China continental)**. Luego cierra y abre la app.
 
@@ -83,12 +81,13 @@ Detalle completo en [CREDITS.md](CREDITS.md); los textos de las licencias están
 ## Estructura
 
 ```
-data/            listas fuente, diccionario español, frases y diálogos (texto editable)
+data/            listas fuente, diccionario español, frases, diálogos y el curso (course.mjs)
 scripts/         generación y validación de datos, iconos
-src/lib/         FSRS, estado y copias de seguridad, voz, pinyin
+src/course/      motor de lecciones, corrección, progreso y repaso
+src/lib/         FSRS, estado y copias de seguridad, voz, sonidos, pinyin
 src/screens/     pantallas
 tests/           pruebas unitarias        e2e/   prueba Playwright
 docs/            capturas y revisión del pinyin (pinyin-review.txt)
 ```
 
-El modelo de datos admite más niveles: añadir HSK2 consiste en añadir su lista a `COURSES` en `scripts/lib-data.mjs` y sus entradas a `data/words.txt`.
+El modelo admite más unidades: basta con añadir unidades a `data/course.mjs` (por ejemplo, las palabras extra del HSK 3.0 o el HSK2) con sus entradas en `data/words.txt`.

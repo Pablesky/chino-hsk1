@@ -1,10 +1,8 @@
 import { useEffect, useState } from 'preact/hooks';
 import { update, useAppState } from '../lib/store';
-import { COURSES } from '../lib/data';
-import { CARD_TYPES, CARD_TYPE_LABEL } from '../lib/srs';
 import { chineseVoice, onVoicesChanged, speak } from '../lib/speech';
 import { TopBar, VoiceSteps } from '../components/ui';
-import type { CardType } from '../lib/types';
+import type { PinyinMode } from '../lib/state';
 
 export function Settings() {
   const s = useAppState();
@@ -18,42 +16,35 @@ export function Settings() {
     const v = url.trim();
     if (v && !/^https?:\/\/\S+$/i.test(v)) { setUrlMsg('Escribe una dirección completa que empiece por https://'); return; }
     set('academyUrl', v);
-    setUrlMsg(v ? 'Guardado. Lo verás en Inicio y en Más.' : 'Enlace borrado.');
+    setUrlMsg(v ? 'Guardado. Lo verás en «Más».' : 'Enlace borrado.');
   }
-  function toggleType(t: CardType, on: boolean) {
-    const types = on ? CARD_TYPES.filter((x) => x === t || st.types.includes(x)) : st.types.filter((x) => x !== t);
-    if (types.length) set('types', types);
-  }
+  const modes: [PinyinMode, string, string][] = [
+    ['siempre', 'Siempre', 'Pinyin debajo de todo el chino.'],
+    ['nuevas', 'Solo en palabras nuevas', 'Desaparece cuando ya conoces la palabra (recomendado).'],
+    ['nunca', 'Nunca', 'Solo caracteres; toca una palabra para ver su pinyin.'],
+  ];
   return (
     <div>
       <TopBar title="Ajustes" back="#/mas" />
       <div class="card">
-        <h2>Curso</h2>
-        {COURSES.map((c) => (
-          <label key={c.id} class="row" style={{ alignItems: 'flex-start', margin: '10px 0' }}>
-            <input type="radio" name="course" style={{ width: '22px', height: '22px', marginTop: '3px' }} checked={st.courseId === c.id} onChange={() => set('courseId', c.id)} />
-            <span class="grow"><b>{c.name}</b><br /><span class="small muted">{c.description} {c.chars.length} caracteres.</span></span>
+        <h2>Pinyin en los ejercicios</h2>
+        {modes.map(([m, t, d]) => (
+          <label key={m} class="row" style={{ alignItems: 'flex-start', margin: '10px 0' }}>
+            <input type="radio" name="pinyin" style={{ width: '22px', height: '22px', marginTop: '3px' }} checked={st.pinyin === m} onChange={() => set('pinyin', m)} />
+            <span class="grow"><b>{t}</b><br /><span class="small muted">{d}</span></span>
           </label>
         ))}
-        <p class="small muted">El progreso de cada palabra se conserva aunque cambies de curso (muchas palabras se comparten).</p>
       </div>
       <div class="card">
-        <h2>Estudio</h2>
-        <label class="field"><span>Palabras nuevas por día: <b>{st.newPerDay}</b></span>
-          <input type="range" min={0} max={40} step={1} value={st.newPerDay} style={{ width: '100%' }} onInput={(e) => set('newPerDay', Number((e.target as HTMLInputElement).value))} />
+        <h2>Objetivo diario</h2>
+        <label class="field"><span>XP al día: <b>{st.dailyXp}</b> (una lección da unos 15 XP)</span>
+          <input type="range" min={10} max={150} step={10} value={st.dailyXp} style={{ width: '100%' }} onInput={(e) => set('dailyXp', Number((e.target as HTMLInputElement).value))} />
         </label>
-        <label class="field"><span>Objetivo diario de repasos: <b>{st.dailyGoal}</b></span>
-          <input type="range" min={5} max={200} step={5} value={st.dailyGoal} style={{ width: '100%' }} onInput={(e) => set('dailyGoal', Number((e.target as HTMLInputElement).value))} />
-        </label>
-        <div class="small muted">Tipos de tarjeta</div>
-        {CARD_TYPES.map((t) => (
-          <label key={t} class="row" style={{ minHeight: '44px' }}>
-            <input type="checkbox" style={{ width: '22px', height: '22px' }} checked={st.types.includes(t)} onChange={(e) => toggleType(t, (e.target as HTMLInputElement).checked)} /> {CARD_TYPE_LABEL[t]}
-          </label>
-        ))}
-        <label class="row" style={{ minHeight: '44px' }}>
-          <input type="checkbox" style={{ width: '22px', height: '22px' }} checked={st.showPinyinFront} onChange={(e) => set('showPinyinFront', (e.target as HTMLInputElement).checked)} /> Mostrar pinyin antes de dar la vuelta
-        </label>
+        <label class="row" style={{ minHeight: '44px' }}><input type="checkbox" style={{ width: '22px', height: '22px' }} checked={st.sound} onChange={(e) => set('sound', (e.target as HTMLInputElement).checked)} /> Sonidos de acierto y fallo</label>
+        <label class="row" style={{ minHeight: '44px' }}><input type="checkbox" style={{ width: '22px', height: '22px' }} checked={st.vibrate} onChange={(e) => set('vibrate', (e.target as HTMLInputElement).checked)} /> Vibración</label>
+        {s.speakOffUntil > Date.now() && (
+          <button class="btn block" onClick={() => update((x) => { x.speakOffUntil = 0; })}>Volver a activar los ejercicios de hablar</button>
+        )}
       </div>
       <div class="card">
         <h2>Voz</h2>
@@ -70,6 +61,10 @@ export function Settings() {
         <input class="input" type="url" inputMode="url" placeholder="https://…" value={url} onInput={(e) => setUrl((e.target as HTMLInputElement).value)} />
         <button class="btn block" style={{ marginTop: '8px' }} onClick={saveUrl}>Guardar enlace</button>
         {urlMsg && <p class="small" role="status">{urlMsg}</p>}
+      </div>
+      <div class="card">
+        <h2>Volver a ver la introducción</h2>
+        <button class="btn block" onClick={() => update((x) => { x.onboarded = false; x.coach = {}; })}>Ver tutorial otra vez</button>
       </div>
     </div>
   );

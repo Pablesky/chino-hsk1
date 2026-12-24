@@ -1,24 +1,14 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import HanziWriter from 'hanzi-writer';
 import { update, useAppState } from '../lib/store';
-import { CHARS, courseById, hasStrokes, lookup } from '../lib/data';
+import { CHARS, hasStrokes, lookup } from '../lib/data';
 import { dayKey } from '../lib/date';
 import { speak } from '../lib/speech';
 import { Pinyin, TopBar, WordSheet } from '../components/ui';
 
-/** Stroke data for every character the app uses, in one bundle precached by the service worker (works offline). */
-let bundle: Promise<Record<string, unknown>> | null = null;
-export function loadStrokes(ch: string): Promise<unknown> {
-  bundle ??= fetch(new URL('strokes.json', document.baseURI).href).then((r) => {
-    if (!r.ok) throw new Error('Sin datos de trazos');
-    return r.json();
-  });
-  bundle.catch(() => { bundle = null; });
-  return bundle.then((b) => {
-    if (!b[ch]) throw new Error('Sin datos de trazos');
-    return b[ch];
-  });
-}
+import { loadStrokes } from '../components/WriterQuiz';
+import { UNITS } from '../course/engine';
+const COURSE_CHARS = [...new Set([...UNITS.flatMap((u) => u.chars), ...UNITS.flatMap((u) => u.words.flatMap((w) => [...w]))])];
 
 function GridLines() {
   return (
@@ -110,7 +100,7 @@ function Writer({ ch }: { ch: string }) {
 
 export function Characters({ ch }: { ch?: string }) {
   const s = useAppState();
-  const course = courseById(s.settings.courseId);
+  const course = { name: 'el curso', chars: COURSE_CHARS };
   const [open, setOpen] = useState<string | null>(null);
   if (ch) {
     const info = CHARS[ch];
@@ -154,8 +144,8 @@ export function Characters({ ch }: { ch?: string }) {
   const practiced = course.chars.filter((c) => s.chars[c]?.quizzes).length;
   return (
     <div>
-      <TopBar title="Caracteres" />
-      <p class="muted small">{course.chars.length} caracteres en {course.name}. Practicados: {practiced}. Toca uno para ver el orden de los trazos y escribirlo con el dedo.</p>
+      <TopBar title="Caracteres" back="#/practicar" />
+      <p class="muted small">{course.chars.length} caracteres del curso (primero los que se escriben en cada unidad). Practicados: {practiced}. Toca uno para ver el orden de los trazos y escribirlo con el dedo.</p>
       <div class="char-grid" data-testid="char-grid">
         {course.chars.map((c) => (
           <button key={c} class={s.chars[c]?.quizzes ? 'done' : ''} onClick={() => (location.hash = `#/caracteres/${encodeURIComponent(c)}`)} aria-label={c}>{c}</button>

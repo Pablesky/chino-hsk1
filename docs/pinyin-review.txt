@@ -256,3 +256,136 @@
 这个字读"喝"，喝水的"喝"。	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
 我明白了，谢谢老师！	白	bai (pinyin-pro: bái)	tono neutro
 我明白了，谢谢老师！	谢	xie (pinyin-pro: xiè)	tono neutro
+对不起	不	bu (pinyin-pro: bù)	tono neutro
+没关系	系	xi (pinyin-pro: xì)	tono neutro
+对不起！	不	bu (pinyin-pro: bù)	tono neutro
+没关系！	系	xi (pinyin-pro: xì)	tono neutro
+对不起！——没关系！	不	bu (pinyin-pro: bù)	tono neutro
+对不起！——没关系！	系	xi (pinyin-pro: xì)	tono neutro
+对不起！——没关系！	不	bu (pinyin-pro: bù)	tono neutro
+对不起！——没关系！	系	xi (pinyin-pro: xì)	tono neutro
+对不起！	不	bu (pinyin-pro: bù)	tono neutro
+没关系！	系	xi (pinyin-pro: xì)	tono neutro
+对不起！	不	bu (pinyin-pro: bù)	tono neutro
+没关系！	系	xi (pinyin-pro: xì)	tono neutro
+谢谢你！	谢	xie (pinyin-pro: xiè)	tono neutro
+不客气！	气	qi (pinyin-pro: qì)	tono neutro
+谢谢你！——不客气！	谢	xie (pinyin-pro: xiè)	tono neutro
+谢谢你！——不客气！	气	qi (pinyin-pro: qì)	tono neutro
+没关系	系	xi (pinyin-pro: xì)	tono neutro
+谢谢您！——不客气！	谢	xie (pinyin-pro: xiè)	tono neutro
+谢谢您！——不客气！	气	qi (pinyin-pro: qì)	tono neutro
+对不起	不	bu (pinyin-pro: bù)	tono neutro
+不客气！	气	qi (pinyin-pro: qì)	tono neutro
+不客气！	气	qi (pinyin-pro: qì)	tono neutro
+谢谢你，再见！	谢	xie (pinyin-pro: xiè)	tono neutro
+没关系	系	xi (pinyin-pro: xì)	tono neutro
+不客气	气	qi (pinyin-pro: qì)	tono neutro
+谢谢你！	谢	xie (pinyin-pro: xiè)	tono neutro
+谢谢您！	谢	xie (pinyin-pro: xiè)	tono neutro
+谢谢你们！	谢	xie (pinyin-pro: xiè)	tono neutro
+不客气！	气	qi (pinyin-pro: qì)	tono neutro
+谢谢你！	谢	xie (pinyin-pro: xiè)	tono neutro
+不客气！	气	qi (pinyin-pro: qì)	tono neutro
+你叫什么名字？	字	zi (pinyin-pro: zì)	tono neutro
+你叫什么名字？	字	zi (pinyin-pro: zì)	tono neutro
+我是学生。	生	sheng (pinyin-pro: shēng)	tono neutro
+我是学生。	生	sheng (pinyin-pro: shēng)	tono neutro
+名字	字	zi (pinyin-pro: zì)	tono neutro
+你是学生吗？	生	sheng (pinyin-pro: shēng)	tono neutro
+你叫什么名字？	字	zi (pinyin-pro: zì)	tono neutro
+我是学生。	生	sheng (pinyin-pro: shēng)	tono neutro
+你好！你叫什么名字？	字	zi (pinyin-pro: zì)	tono neutro
+他是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+她是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+谁	谁	shéi (pinyin-pro: shuí)	variante revisada
+他是我的朋友。	友	you (pinyin-pro: yǒu)	tono neutro
+他是我的朋友。	友	you (pinyin-pro: yǒu)	tono neutro
+你的汉语老师是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+谁	谁	shéi (pinyin-pro: shuí)	variante revisada
+我是学生，你呢？	生	sheng (pinyin-pro: shēng)	tono neutro
+他是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+他是我的朋友。	友	you (pinyin-pro: yǒu)	tono neutro
+他是我朋友。	友	you (pinyin-pro: yǒu)	tono neutro
+你的汉语老师是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+谁是你的汉语老师？	谁	shéi (pinyin-pro: shuí)	variante revisada
+小明，她是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+她是中国人。你的汉语老师是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+谁	谁	shéi (pinyin-pro: shuí)	variante revisada
+你的名字怎么写？	字	zi (pinyin-pro: zì)	tono neutro
+你的名字怎么读？	字	zi (pinyin-pro: zì)	tono neutro
+你的名字怎么写？	字	zi (pinyin-pro: zì)	tono neutro
+谁	谁	shéi (pinyin-pro: shuí)	variante revisada
+你的名字怎么读？	字	zi (pinyin-pro: zì)	tono neutro
+你的名字怎么写？	字	zi (pinyin-pro: zì)	tono neutro
+你的名字怎么读？	字	zi (pinyin-pro: zì)	tono neutro
+谁	谁	shéi (pinyin-pro: shuí)	variante revisada
+谢谢	谢	xie (pinyin-pro: xiè)	tono neutro
+没关系	系	xi (pinyin-pro: xì)	tono neutro
+这个杯子	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+那个人是谁？	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+那个人是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+这个杯子很好。	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+那个人是谁？	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+那个人是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+这个杯子多少钱？	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+这个杯子多少钱？	少	shao (pinyin-pro: shǎo)	tono neutro
+这个杯子多少钱？	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+这个杯子多少钱？	少	shao (pinyin-pro: shǎo)	tono neutro
+那个杯子十五块。	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+这个杯子多少钱？	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+这个杯子多少钱？	少	shao (pinyin-pro: shǎo)	tono neutro
+那个人是谁？	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+那个人是谁？	谁	shéi (pinyin-pro: shuí)	variante revisada
+我买那个。	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+我想买杯子。这个杯子多少钱？	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+我想买杯子。这个杯子多少钱？	少	shao (pinyin-pro: shǎo)	tono neutro
+那个呢？	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+那个十五块。	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+我买那个。	个	gè (pinyin-pro: ge)	lectura del diccionario revisada
+你在哪儿？	儿	r (pinyin-pro: ér)	erhua
+我的猫在那儿。	儿	r (pinyin-pro: ér)	erhua
+你在哪儿？	儿	r (pinyin-pro: ér)	erhua
+我妈妈在哪儿？	儿	r (pinyin-pro: ér)	erhua
+谁	谁	shéi (pinyin-pro: shuí)	variante revisada
+哪儿	儿	r (pinyin-pro: ér)	erhua
+你儿子在哪儿工作？	儿	r (pinyin-pro: ér)	erhua
+你儿子在哪儿工作？	儿	r (pinyin-pro: ér)	erhua
+你在哪儿？	儿	r (pinyin-pro: ér)	erhua
+我的猫在那儿。	儿	r (pinyin-pro: ér)	erhua
+你儿子在哪儿工作？	儿	r (pinyin-pro: ér)	erhua
+他在哪儿工作？	儿	r (pinyin-pro: ér)	erhua
+我能坐这儿吗？	儿	r (pinyin-pro: ér)	erhua
+我能坐这儿吗？	儿	r (pinyin-pro: ér)	erhua
+我能坐这儿吗？	儿	r (pinyin-pro: ér)	erhua
+哪儿	儿	r (pinyin-pro: ér)	erhua
+我能坐这儿吗？	儿	r (pinyin-pro: ér)	erhua
+学校前面有一个商店。	面	mian (pinyin-pro: miàn)	tono neutro
+你的书在椅子后面。	面	mian (pinyin-pro: miàn)	tono neutro
+老师，我能坐这儿吗？	儿	r (pinyin-pro: ér)	erhua
+谢谢！我的书呢？	谢	xie (pinyin-pro: xiè)	tono neutro
+你看，在椅子后面。	面	mian (pinyin-pro: miàn)	tono neutro
+你什么时候回家？	候	hou (pinyin-pro: hòu)	tono neutro
+你什么时候回家？	候	hou (pinyin-pro: hòu)	tono neutro
+你什么时候回家？	候	hou (pinyin-pro: hòu)	tono neutro
+你住在哪儿？	儿	r (pinyin-pro: ér)	erhua
+我们什么时候吃饭？	候	hou (pinyin-pro: hòu)	tono neutro
+很好，谢谢。	谢	xie (pinyin-pro: xiè)	tono neutro
+你买了什么东西？	西	xi (pinyin-pro: xī)	tono neutro
+你买了什么东西？	西	xi (pinyin-pro: xī)	tono neutro
+一点儿	儿	r (pinyin-pro: ér)	erhua
+我会说一点儿汉语。	儿	r (pinyin-pro: ér)	erhua
+我们都是学生。	生	sheng (pinyin-pro: shēng)	tono neutro
+我会说一点儿汉语。	儿	r (pinyin-pro: ér)	erhua
+你买了什么东西？	西	xi (pinyin-pro: xī)	tono neutro
+先生，您的车在后面。	生	sheng (pinyin-pro: shēng)	tono neutro
+先生，您的车在后面。	面	mian (pinyin-pro: miàn)	tono neutro
+你什么时候回来？	候	hou (pinyin-pro: hòu)	tono neutro
+你什么时候回来？	来	lai (pinyin-pro: lái)	tono neutro
+谢谢！商店里人很少。	谢	xie (pinyin-pro: xiè)	tono neutro
+看见了，她在商店前面。	面	mian (pinyin-pro: miàn)	tono neutro
+你是什么时候来北京的？	候	hou (pinyin-pro: hòu)	tono neutro
+谁	谁	shéi (pinyin-pro: shuí)	variante revisada
+你是什么时候来北京的？	候	hou (pinyin-pro: hòu)	tono neutro
+你是什么时候来的北京？	候	hou (pinyin-pro: hòu)	tono neutro
+小明，你是什么时候来西班牙的？	候	hou (pinyin-pro: hòu)	tono neutro

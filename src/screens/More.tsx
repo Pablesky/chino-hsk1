@@ -4,10 +4,10 @@ import { TopBar } from '../components/ui';
 export function More() {
   const s = useAppState();
   const items = [
-    ['#/dialogos', '💬', 'Diálogos', 'Conversaciones cortas por temas'],
+    ['#/como-funciona', '🐼', '¿Cómo funciona?', 'El método, en pocas palabras'],
     ['#/clase', '➕', 'Mis palabras de clase', 'Añade el vocabulario de tus clases'],
     ['#/progreso', '📈', 'Progreso', 'Estadísticas y copia de seguridad'],
-    ['#/ajustes', '⚙️', 'Ajustes', 'Curso, palabras por día, voz, academia'],
+    ['#/ajustes', '⚙️', 'Ajustes', 'Pinyin, objetivo diario, voz, academia'],
     ['#/ayuda', '❓', 'Ayuda', 'Pinyin, tonos, voz china, instalación'],
   ];
   return (

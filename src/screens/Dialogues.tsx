@@ -1,44 +1,44 @@
 import { useState } from 'preact/hooks';
-import { DIALOGUES, TOPICS, lookup } from '../lib/data';
+import { UNITS } from '../course/engine';
 import { speak } from '../lib/speech';
 import { useAppState } from '../lib/store';
-import { Pinyin, TokenLine, TopBar, VoiceBanner } from '../components/ui';
-import type { Token } from '../lib/types';
+import { TokenLine, TopBar, VoiceBanner, WordSheet } from '../components/ui';
 
 export function Dialogues({ id }: { id?: string }) {
   const s = useAppState();
-  const [showPy, setShowPy] = useState(true);
+  const [showPy, setShowPy] = useState(s.settings.pinyin !== 'nunca');
   const [showEs, setShowEs] = useState(true);
-  const [tok, setTok] = useState<Token | null>(null);
+  const [sheet, setSheet] = useState<string | null>(null);
   const [playing, setPlaying] = useState(-1);
-  const d = DIALOGUES.find((x) => x.id === id);
-  if (!d) {
+  const all = UNITS.flatMap((u) => u.dialogues.map((d) => ({ u, d })));
+  const open = (uid: number) => uid < s.startUnit || Object.keys(s.lessons).some((k) => k.startsWith(`u${uid}-`));
+  const item = all.find((x) => x.d.id === id);
+  if (!item) {
     return (
       <div>
-        <TopBar title="Diálogos" back="#/mas" />
+        <TopBar title="Diálogos" back="#/practicar" />
+        <p class="small muted">Se abren al empezar cada unidad.</p>
         <ul class="list">
-          {DIALOGUES.map((x) => (
-            <li key={x.id}>
-              <a class="wordrow" href={`#/dialogos/${x.id}`} style={{ textDecoration: 'none', color: 'inherit', display: 'flex', gap: '12px', flex: 1, alignItems: 'center' }}>
-                <span class="h">{x.lines[0].zh.slice(0, 2)}</span>
-                <span class="grow"><b>{x.title}</b><br /><span class="small muted">{TOPICS[x.topic] ?? x.topic} · {x.lines.length} frases</span></span>
-                <span>›</span>
-              </a>
+          {all.map(({ u, d }) => (
+            <li key={d.id}>
+              {open(u.id) ? (
+                <a href={`#/dialogos/${d.id}`} style={{ display: 'flex', gap: '12px', flex: 1, textDecoration: 'none', color: 'inherit' }}>
+                  <span class="h">{d.lines[0].zh.slice(0, 2)}</span><span class="grow"><b>{d.title}</b><br /><span class="small muted">Unidad {u.id} · {u.es}</span></span>›
+                </a>
+              ) : (
+                <span class="muted" style={{ display: 'flex', gap: '12px', flex: 1 }}><span class="h">🔒</span><span class="grow">{d.title}<br /><span class="small">Unidad {u.id}</span></span></span>
+              )}
             </li>
           ))}
         </ul>
       </div>
     );
   }
+  const d = item.d;
   async function playAll() {
-    for (let i = 0; i < d!.lines.length; i++) {
-      setPlaying(i);
-      await speak(d!.lines[i].zh, s.settings.rate);
-      await new Promise((r) => setTimeout(r, 350));
-    }
+    for (let i = 0; i < d.lines.length; i++) { setPlaying(i); await speak(d.lines[i].zh, s.settings.rate); await new Promise((r) => setTimeout(r, 300)); }
     setPlaying(-1);
   }
-  const w = tok ? lookup(tok.t, s.classWords) : null;
   return (
     <div>
       <TopBar title={d.title} back="#/dialogos" />
@@ -48,32 +48,17 @@ export function Dialogues({ id }: { id?: string }) {
         <label><input type="checkbox" checked={showEs} onChange={(e) => setShowEs((e.target as HTMLInputElement).checked)} /> Traducción</label>
         <button class="btn grow" onClick={playAll}>▶︎ Escuchar todo</button>
       </div>
-      <p class="small muted">Toca una palabra para ver su pinyin y significado.</p>
       {d.lines.map((l, i) => (
         <div key={i} class={'line ' + l.who}>
           <button class="icon-btn" aria-label="Escuchar frase" style={playing === i ? { background: 'var(--accent-soft)' } : {}} onClick={() => speak(l.zh, s.settings.rate)}>🔊</button>
           <div class="bubble">
             <div class="who han">{d.speakers[l.who]}</div>
-            <TokenLine tokens={l.tokens} showPinyin={showPy} sel={tok?.t} onTap={(t) => { setTok(t); speak(t.t, s.settings.rate); }} />
+            <TokenLine tokens={l.tokens} showPinyin={showPy} onTap={(t) => setSheet(t.t)} />
             {showEs && <div class="small muted">{l.es}</div>}
           </div>
         </div>
       ))}
-      {tok && (
-        <div class="sheet-bg" onClick={() => setTok(null)}>
-          <div class="sheet" onClick={(e) => e.stopPropagation()} data-testid="token-sheet">
-            <div class="row">
-              <span class="hz">{tok.t}</span>
-              <div class="grow">
-                <div style={{ fontSize: '22px' }}><Pinyin syl={tok.py ?? []} /></div>
-                <div>{w ? <><span class="muted small">{w.pos}</span> {w.es}</> : <span class="muted">Sin traducción</span>}</div>
-              </div>
-              <button class="icon-btn" onClick={() => speak(tok.t, s.settings.rate)} aria-label="Escuchar">🔊</button>
-            </div>
-            <button class="btn block" style={{ marginTop: '12px' }} onClick={() => setTok(null)}>Cerrar</button>
-          </div>
-        </div>
-      )}
+      {sheet && <WordSheet id={sheet} onClose={() => setSheet(null)} />}
     </div>
   );
 }

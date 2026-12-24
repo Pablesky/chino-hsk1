@@ -6,12 +6,18 @@ import { emptyState, importBackup, type AppState } from './state';
 const KEY = 'chino-hsk1-state';
 let state: AppState = emptyState();
 let loaded = false;
+/** True if this launch converted a v1 (flashcard) state. */
+export let migratedFromV1 = false;
 const listeners = new Set<() => void>();
 
 export async function loadState(): Promise<void> {
   try {
     const raw = await get<string>(KEY);
-    if (raw) state = importBackup(JSON.stringify({ kind: 'chino-hsk1-backup', state: JSON.parse(raw) }));
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      state = importBackup(JSON.stringify({ kind: 'chino-hsk1-backup', state: parsed }));
+      if (parsed.version === 1) { migratedFromV1 = true; await set(KEY, JSON.stringify(state)); }
+    }
   } catch (e) {
     console.error('No se pudo leer el progreso', e);
   }

@@ -11,19 +11,19 @@
 本 | běn | clas. | gramatica | clasificador de libros y cuadernos
 不 | bù | adv. | gramatica | no (niega verbos y adjetivos)
 不客气 | bú kè qi | expr. | saludos | de nada, no hay de qué
-菜 | cài | s. | comida | plato (de comida); verdura | 个
+菜 | cài | s. | comida | plato (de comida), comida, cocina (中国菜); verdura | 个
 茶 | chá | s. | comida | té | 杯
 吃 | chī | v. | comida | comer
 出租车 | chū zū chē | s. | transporte | taxi | 辆
 打电话 | dǎ diàn huà | v. | acciones | llamar por teléfono
 大 | dà | adj. | descripcion | grande; mayor (de edad)
 的 | de | part. | gramatica | partícula de posesión y modificación («de», «-'s»)
-点 | diǎn | clas. | tiempo | en punto (hora); punto
+点 | diǎn | clas. | tiempo | hora (三点 = las tres); punto
 电脑 | diàn nǎo | s. | casa | ordenador | 台
 电视 | diàn shì | s. | ocio | televisión, tele
 电影 | diàn yǐng | s. | ocio | película; cine | 个
 东西 | dōng xi | s. | compras | cosa, objeto | 个
-都 | dōu | adv. | gramatica | todos, ambos; ya
+都 | dōu | adv. | gramatica | todos, ambos
 读 | dú | v. | estudios | leer (en voz alta); estudiar
 对不起 | duì bu qǐ | expr. | saludos | lo siento, perdón
 多 | duō | adj. | descripcion | mucho, muchos; ¿cuán…? (多大)
@@ -44,7 +44,7 @@
 很 | hěn | adv. | gramatica | muy
 后面 | hòu mian | s. | direcciones | detrás, parte de atrás
 回 | huí | v. | acciones | volver, regresar
-会 | huì | v. | acciones | saber (hacer algo aprendido); poder
+会 | huì | v. | acciones | saber (hacer algo aprendido); (futuro probable) ir a…, -rá
 火车站 | huǒ chē zhàn | s. | transporte | estación de tren | 个
 几 | jǐ | pron. | numeros | ¿cuántos? (cantidades pequeñas); algunos
 家 | jiā | s. | casa | casa, hogar, familia | 个
@@ -73,13 +73,13 @@
 明天 | míng tiān | s. | tiempo | mañana (el día siguiente)
 哪 | nǎ | pron. | gramatica | ¿cuál?, ¿qué?
 那 | nà | pron. | gramatica | ese, esa, aquel; eso
-呢 | ne | part. | gramatica | partícula: «¿y…?» (pregunta de vuelta)
+呢 | ne | part. | gramatica | partícula: «¿y…?» (pregunta de vuelta); acción en curso (在…呢); «¿dónde está…?» (我的书呢？)
 能 | néng | v. | acciones | poder (ser capaz, estar permitido)
 你 | nǐ | pron. | personas | tú
 年 | nián | s. | tiempo | año
 女儿 | nǚ ér | s. | familia | hija | 个
 朋友 | péng you | s. | personas | amigo, amiga | 个
-漂亮 | piào liang | adj. | descripcion | guapo, bonito
+漂亮 | piào liang | adj. | descripcion | bonito; guapa
 苹果 | píng guǒ | s. | comida | manzana | 个
 七 | qī | num. | numeros | siete
 前面 | qián mian | s. | direcciones | delante, parte de delante

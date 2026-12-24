@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { update, useAppState } from '../lib/store';
 import { hasStrokes, WORDS } from '../lib/data';
+import { newCard } from '../lib/srs';
 import { Pinyin, TopBar } from '../components/ui';
 import type { Word } from '../lib/types';
 
@@ -43,15 +44,15 @@ export function ClassWords() {
       id: 'c-' + Date.now().toString(36), hanzi: h, pinyin: py.trim().split(/\s+/), pos: '', topic: 'clase',
       es: es.trim(), tag: tag.trim() || defaultTag(), custom: true, created: new Date().toISOString(),
     };
-    update((st) => { st.classWords.push(w); });
-    setMsg(`«${h}» añadida. Aparecerá en tus repasos como palabra nueva.`);
+    update((st) => { st.classWords.push(w); st.words[w.id] = newCard(w.id, 'hz2es'); });
+    setMsg(`«${h}» añadida. Entra en tus repasos (Practicar > Repasar).`);
     setHanzi(''); setPy(''); setEs(''); setPyEdited(false);
   }
   function remove(id: string) {
     if (!confirm('¿Borrar esta palabra y su progreso?')) return;
     update((st) => {
       st.classWords = st.classWords.filter((w) => w.id !== id);
-      for (const k of Object.keys(st.cards)) if (st.cards[k].wordId === id) delete st.cards[k];
+      delete st.words[id];
     });
   }
   const groups = new Map<string, Word[]>();

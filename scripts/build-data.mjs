@@ -5,6 +5,7 @@ import { createRequire } from 'node:module';
 import { pinyin } from 'pinyin-pro';
 import { ROOT, DATA, COURSES, loadWords, loadSource, readLines, isHan, checkWordPinyin, stripTones, toneOf } from './lib-data.mjs';
 import { buildSentences, POLY } from './lib-sentences.mjs';
+import { buildCourse } from './lib-course.mjs';
 
 const require = createRequire(import.meta.url);
 const OUT = join(ROOT, 'src', 'data', 'gen');
@@ -34,11 +35,21 @@ const courses = COURSES.map((c) => {
 const { sentences, dialogues, report } = buildSentences(words, extras);
 for (const p of report.errors) problems.push(p);
 
+const sentenceChars = new Set();
+// 2b. Guided course (v2).
+const course = buildCourse(words, extras, courses[0].wordIds);
+for (const p of course.errors) problems.push(p);
+report.reviewed.push(...course.reviewed);
+for (const u of course.units) {
+  for (const g of u.grammar) for (const x of [...g.examples, ...g.gaps.map((y) => ({ zh: y.full }))]) for (const ch of x.zh) if (isHan(ch)) sentenceChars.add(ch);
+  for (const s of u.sentences) for (const ch of s.zh) if (isHan(ch)) sentenceChars.add(ch);
+  for (const d of u.dialogues) for (const l of d.lines) for (const ch of l.zh) if (isHan(ch)) sentenceChars.add(ch);
+}
+
 // 3. Characters.
 const allCourseWords = new Set(courses.flatMap((c) => c.wordIds));
 const chars = {};
 for (const id of allCourseWords) for (const ch of words.get(id).hanzi) if (isHan(ch)) (chars[ch] ??= { words: [] }).words.push(id);
-const sentenceChars = new Set();
 for (const list of Object.values(sentences)) for (const s of list) for (const ch of s.zh) if (isHan(ch)) sentenceChars.add(ch);
 for (const d of dialogues) for (const l of d.lines) for (const ch of l.zh) if (isHan(ch)) sentenceChars.add(ch);
 const strokeChars = new Set([...Object.keys(chars), ...sentenceChars]);
@@ -105,9 +116,11 @@ write('chars.json', chars);
 write('dialogues.json', dialogues);
 write('syllables.json', syll);
 write('strokes-index.json', strokeIndex);
+write('course.json', course.units);
 
 console.log('Palabras:', allCourseWords.size, '· extras:', extras.size, '· frases:', Object.values(sentences).flat().length, '· diálogos:', dialogues.length);
 for (const c of courseOut) console.log(`  ${c.id}: ${c.wordIds.length} palabras, ${c.chars.length} caracteres, ${c.sentenceCount} frases (${c.wordsWithSentence} palabras con frase)`);
+console.log('Curso guiado:', course.units.length, 'unidades,', course.units.reduce((n, u) => n + u.sentences.length, 0), 'frases,', course.units.reduce((n, u) => n + u.grammar.length, 0), 'puntos de gramática');
 console.log('Caracteres con trazos empaquetados:', strokeIndex.length, '· sílabas:', Object.keys(syll).length);
 if (report.reviewed.length) writeFileSync(join(ROOT, 'docs', 'pinyin-review.txt'), report.reviewed.join('\n') + '\n');
 if (problems.length) {

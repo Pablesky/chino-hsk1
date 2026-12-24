@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { courseById, lookup } from '../lib/data';
+import { lookup } from '../lib/data';
+import { UNITS } from '../course/engine';
 import { listen, recognitionSupported, RECOGNITION_ERRORS, speak } from '../lib/speech';
 import { stripTones } from '../lib/pinyin';
 import { update, useAppState } from '../lib/store';
-import { activeWordIds } from '../lib/session';
 import { Pinyin, SentencePinyin, TopBar, VoiceBanner } from '../components/ui';
 import type { Sentence, Word } from '../lib/types';
 
@@ -36,9 +36,9 @@ function SayIt() {
   const s = useAppState();
   const [kind, setKind] = useState<'palabra' | 'frase'>('palabra');
   const ids = useMemo(() => {
-    const seen = activeWordIds(s).filter((id) => Object.keys(s.cards).some((k) => k.startsWith(id + '::')));
-    return seen.length >= 5 ? seen : courseById(s.settings.courseId).wordIds;
-  }, [s.settings.courseId]);
+    const seen = Object.keys(s.words);
+    return seen.length >= 5 ? seen : UNITS[0].words;
+  }, []);
   const targets = useMemo(() => pickTargets(ids, s.classWords, kind), [ids, kind]);
   const [i, setI] = useState(() => Math.floor(Math.random() * 1000));
   const t = targets[i % targets.length];
@@ -108,7 +108,7 @@ function SayIt() {
 
 function Shadowing() {
   const s = useAppState();
-  const targets = useMemo(() => pickTargets(activeWordIds(s), s.classWords, 'frase'), [s.settings.courseId]);
+  const targets = useMemo(() => { const t = pickTargets(Object.keys(s.words).length ? Object.keys(s.words) : UNITS[0].words, s.classWords, 'frase'); return t.length ? t : pickTargets(UNITS.flatMap((u) => u.words), s.classWords, 'frase'); }, []);
   const [i, setI] = useState(0);
   const t = targets[i % targets.length];
   const [rec, setRec] = useState<MediaRecorder | null>(null);
@@ -178,7 +178,7 @@ export function Speak({ tab }: { tab?: string }) {
   const t = tab === 'shadowing' ? 'shadowing' : 'decir';
   return (
     <div>
-      <TopBar title="Hablar" />
+      <TopBar title="Hablar libre" back="#/practicar" />
       <VoiceBanner />
       <div class="chips">
         <a class={'chip' + (t === 'decir' ? ' on' : '')} href="#/hablar" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>Di la palabra</a>

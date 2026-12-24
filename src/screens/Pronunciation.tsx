@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'preact/hooks';
-import { SYLLABLES, courseById, lookup } from '../lib/data';
+import { SYLLABLES, lookup } from '../lib/data';
+import { UNITS } from '../course/engine';
 import { addTone, toneOf } from '../lib/pinyin';
 import { speak } from '../lib/speech';
 import { update, useAppState } from '../lib/store';
@@ -71,7 +72,7 @@ function Trainer({ rate }: { rate: number }) {
   const s = useAppState();
   const [mode, setMode] = useState<'silabas' | 'grupo' | 'palabras'>('grupo');
   const [set, setSet] = useState(SETS[0] ?? 'ma');
-  const pool = useMemo(() => courseById(s.settings.courseId).wordIds.filter((id) => lookup(id)!.pinyin.length === 2 && !/r$/.test(lookup(id)!.pinyin[1])), [s.settings.courseId]);
+  const pool = useMemo(() => UNITS.flatMap((u) => u.words).filter((id) => lookup(id)!.pinyin.length === 2 && !/r$/.test(lookup(id)!.pinyin[1])), []);
   const [q, setQ] = useState<Q>(() => makeQuestion('grupo', SETS[0] ?? 'ma', pool));
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState({ right: 0, total: 0 });
@@ -144,7 +145,7 @@ export function Pronunciation({ tab }: { tab?: string }) {
   const t = tab === 'tonos' ? 'tonos' : 'tabla';
   return (
     <div>
-      <TopBar title="Pronunciación" />
+      <TopBar title="Pronunciación" back="#/practicar" />
       <VoiceBanner />
       <div class="chips">
         <a class={'chip' + (t === 'tabla' ? ' on' : '')} href="#/pronunciacion" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>Tabla de pinyin</a>

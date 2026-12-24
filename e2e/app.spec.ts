@@ -1,145 +1,179 @@
 import { test, expect, type Page } from '@playwright/test';
-import { mkdirSync, readFileSync } from 'node:fs';
+import { mkdirSync } from 'node:fs';
 
-const SHOTS = process.env.SHOTS_DIR ?? 'docs/screenshots';
+const SHOTS = process.env.SHOTS_DIR ?? 'docs/screenshots-v2';
 mkdirSync(SHOTS, { recursive: true });
 const shot = async (page: Page, name: string) => {
   await expect(page.getByText('Lista para usar sin conexión')).toBeHidden({ timeout: 8000 });
   await page.screenshot({ path: `${SHOTS}/${name}.png` });
 };
-const go = async (page: Page, hash: string) => {
-  await page.evaluate((h) => { location.hash = h; }, hash);
-  await page.waitForTimeout(250);
+
+// Speech recognition is mocked: it "hears" exactly the phrase the exercise asks for.
+const MOCK_SR = () => {
+  class SR {
+    lang = ''; interimResults = false; maxAlternatives = 1; continuous = false;
+    onresult: ((e: unknown) => void) | null = null; onerror: unknown = null; onend: (() => void) | null = null;
+    start() {
+      const ex = (window as unknown as { __chinoEx?: { zh?: string } }).__chinoEx;
+      setTimeout(() => {
+        const r = [{ transcript: ex?.zh ?? '', confidence: 0.9 }];
+        this.onresult?.({ results: [r] });
+        this.onend?.();
+      }, 300);
+    }
+    stop() {} abort() {}
+  }
+  (window as unknown as Record<string, unknown>).webkitSpeechRecognition = SR;
+  (window as unknown as Record<string, unknown>).SpeechRecognition = SR;
 };
 
-test('Chino HSK1 at an Android phone viewport', async ({ page, context, baseURL }) => {
+type Ex = Record<string, any>;
+const esTiles = (es: string) => es.replace(/\([^)]*\)/g, ' ').toLowerCase().replace(/[¿?¡!.,;:—–"«»]/g, ' ').replace(/\s+/g, ' ').trim().split(' ');
+
+/** Answers the current exercise correctly (or wrongly if `wrong`), then presses Comprobar/Continuar. Returns its kind. */
+async function answer(page: Page, wrong = false): Promise<string> {
+  await page.waitForFunction(() => !!(window as any).__chinoEx);
+  const ex: Ex = await page.evaluate(() => (window as any).__chinoEx);
+  const opts = page.getByTestId(ex.kind === 'tone' ? 'tone-options' : 'options').getByRole('button');
+  const clickOpt = async (i: number) => opts.nth(wrong ? (i + 1) % (await opts.count()) : i).click();
+  switch (ex.kind) {
+    case 'new': case 'tip': break;
+    case 'choose': case 'listen': await clickOpt(ex.options.indexOf(ex.word)); break;
+    case 'gap': await clickOpt(ex.gap.options.indexOf(ex.gap.answer)); break;
+    case 'tone': await clickOpt(ex.options.indexOf(ex.answer)); break;
+    case 'pinyin': await clickOpt(ex.options.indexOf(await page.evaluate((id) => (window as any).__chinoWords[id].pinyin.join(' '), ex.word))); break;
+    case 'sound': await clickOpt(ex.options.indexOf(ex.answer)); break;
+    case 'dialogue': await clickOpt(ex.dialogue.questions[ex.q].answer); break;
+    case 'match': {
+      for (const w of ex.pairs) {
+        await page.locator(`.match > div:first-child [data-pair="${w}"]`).click();
+        await page.locator(`.match > div:last-child [data-pair="${w}"]`).click();
+      }
+      break;
+    }
+    case 'build': {
+      const target: string[] = ex.dir === 'zh2es' ? esTiles(ex.sentence.es) : ex.sentence.tokens.filter((t: Ex) => t.py).map((t: Ex) => t.t);
+      const order = wrong ? [...target].reverse() : target;
+      const used = new Set<number>();
+      for (const t of order) {
+        const i = ex.tiles.findIndex((x: string, k: number) => x === t && !used.has(k));
+        used.add(i);
+        await page.getByTestId('bank').locator('button').nth(i).click();
+      }
+      break;
+    }
+    case 'write': {
+      const box = (await page.getByTestId('writer').boundingBox())!;
+      const data = await page.evaluate(async (c) => (await (await fetch('strokes.json')).json())[c], ex.char);
+      const pad = 14, size = box.width - 2, sc = (size - 2 * pad) / 1024;
+      const P = ([x, y]: number[]) => ({ x: box.x + 1 + pad + x * sc, y: box.y + 1 + pad + (900 - y) * sc });
+      const y0 = await page.evaluate(() => scrollY);
+      for (const m of data.medians as number[][][]) {
+        const pts = m.map(P);
+        await page.mouse.move(pts[0].x, pts[0].y); await page.mouse.down();
+        for (const p of pts.slice(1)) await page.mouse.move(p.x, p.y, { steps: 5 });
+        await page.mouse.up(); await page.waitForTimeout(350);
+      }
+      expect(await page.evaluate(() => scrollY)).toBe(y0);
+      break;
+    }
+    case 'speak': await page.getByTestId('mic').click(); break;
+  }
+  if (!['match', 'write', 'speak', 'new', 'tip'].includes(ex.kind)) await page.getByTestId('check').click();
+  await page.getByTestId('continue').waitFor();
+  return ex.kind;
+}
+
+test('Chino HSK1 v2: onboarding, first lesson, review and offline', async ({ page, context, baseURL }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
+  await context.addInitScript(MOCK_SR);
   await page.goto(baseURL!);
-  await expect(page.getByRole('heading', { name: /Chino HSK1/ })).toBeVisible();
-
-  // Manifest and service worker are served relative to the app path; the offline install finishes quickly.
-  const manifestHref = await page.evaluate(() => document.querySelector('link[rel=manifest]')?.getAttribute('href'));
-  expect(manifestHref).toBe('./manifest.webmanifest');
-  const manifest = await (await page.request.get(new URL('manifest.webmanifest', baseURL).href)).json();
-  expect(manifest.name).toBe('Chino HSK1');
-  expect(manifest.display).toBe('standalone');
-  expect(manifest.icons.some((i: { purpose?: string }) => i.purpose === 'maskable')).toBe(true);
-  const t0 = Date.now();
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });
-  console.log(`Service worker activo en ${Date.now() - t0} ms`);
-  const swScope = await page.evaluate(async () => (await navigator.serviceWorker.getRegistration())?.scope);
-  expect(swScope).toBe(new URL('./', baseURL).href);
-  await shot(page, '01-inicio');
 
-  // 1. Study a few cards.
-  await page.getByTestId('study-now').click();
-  for (let i = 0; i < 4; i++) {
-    await expect(page.getByTestId('flashcard')).toBeVisible();
-    if (i === 0) await shot(page, '02-estudiar-pregunta');
-    await page.getByTestId('show-answer').click();
-    await expect(page.getByTestId('grades')).toBeVisible();
-    if (i === 0) await shot(page, '03-estudiar-respuesta');
-    await page.getByRole('button', { name: /^Bien/ }).click();
+  // Onboarding (4 screens) and placement.
+  await expect(page.getByTestId('onboarding')).toBeVisible();
+  for (let k = 1; k <= 4; k++) {
+    await shot(page, `0${k}-tutorial-${k}`);
+    await page.getByTestId('onb-next').click();
   }
-  await go(page, '#/');
-  await expect(page.getByText('4 / 30')).toBeVisible();
+  await expect(page.getByTestId('placement')).toBeVisible();
+  await shot(page, '05-nivel-inicial');
+  await page.getByTestId('from-zero').click();
+  await expect(page.getByTestId('start')).toBeVisible();
+  await shot(page, '06-camino');
 
-  await go(page, '#/vocabulario');
-  await expect(page.locator('.list li').first()).toBeVisible();
-  await shot(page, '04-vocabulario');
-
-  // 2. Writing quiz: trace 八 stroke by stroke along the stroke medians.
-  await go(page, '#/caracteres');
-  await shot(page, '05-caracteres');
-  await go(page, '#/caracteres/八');
-  await page.getByTestId('start-quiz').click();
-  const box = (await page.getByTestId('writer').boundingBox())!;
-  const data = await page.evaluate(async () => (await (await fetch('strokes.json')).json())['八']);
-  const pad = 14;
-  const size = box.width - 2; // inner size (1px border)
-  const scale = (size - 2 * pad) / 1024;
-  const toScreen = ([x, y]: number[]) => ({ x: box.x + 1 + pad + x * scale, y: box.y + 1 + pad + (900 - y) * scale });
-  const scrollBefore = await page.evaluate(() => scrollY);
-  for (const median of data.medians as number[][][]) {
-    const pts = median.map(toScreen);
-    await page.mouse.move(pts[0].x, pts[0].y);
-    await page.mouse.down();
-    for (const p of pts.slice(1)) await page.mouse.move(p.x, p.y, { steps: 6 });
-    await page.mouse.up();
-    await page.waitForTimeout(400);
+  // The whole first lesson of unit 1 (it contains every exercise type).
+  await page.goto(new URL('#/leccion/u1-l0', baseURL).href);
+  const kinds = new Set<string>();
+  let wrongDone = false;
+  let n = 0;
+  while (await page.getByTestId('player').isVisible()) {
+    const ex: Ex = await page.evaluate(() => (window as any).__chinoEx);
+    if (n === 0) await shot(page, '07-leccion-tip-con-ayuda');
+    const makeWrong = !wrongDone && ex.kind === 'choose';
+    const kind = await answer(page, makeWrong);
+    kinds.add(kind);
+    const shotName: Record<string, string> = { new: '08-palabra-nueva', choose: makeWrong ? '09-fallo-con-explicacion' : '09b-elegir', listen: '10-escuchar', match: '11-parejas', build: '12-frase-con-fichas', gap: '13-hueco-gramatica', tone: '14-tono', write: '15-escribir', speak: '16-hablar', dialogue: '17-dialogo' };
+    if (shotName[kind] && !kinds.has('_' + kind)) { await shot(page, shotName[kind]); kinds.add('_' + kind); }
+    if (makeWrong) {
+      wrongDone = true;
+      await expect(page.getByTestId('verdict')).toHaveAttribute('data-correct', 'false');
+    }
+    // Close coach marks as we go (first lesson shows them).
+    if (await page.getByTestId('coach').isVisible()) await page.getByTestId('coach').getByRole('button').click();
+    await page.getByTestId('continue').click();
+    n++;
+    if (await page.getByTestId('summary').isVisible()) break;
   }
-  await expect(page.getByTestId('writer-msg')).toContainText(/Perfecto|Hecho/, { timeout: 10_000 });
-  expect(await page.evaluate(() => scrollY)).toBe(scrollBefore);
-  expect(await page.getByTestId('writer').evaluate((el) => getComputedStyle(el).touchAction)).toBe('none');
-  await shot(page, '06-caracter-escritura');
+  for (const k of ['tip', 'new', 'choose', 'listen', 'match', 'build', 'gap', 'tone', 'write', 'speak', 'dialogue']) expect(kinds, k).toContain(k);
+  await expect(page.getByTestId('summary')).toBeVisible();
+  await shot(page, '18-resumen');
+  await page.getByTestId('summary-continue').click();
+  await expect(page.locator('[data-lesson="u1-l0"] .node.done')).toBeVisible();
+  await expect(page.locator('[data-current="true"]')).toBeVisible();
+  await shot(page, '19-camino-tras-leccion');
 
-  // 3. Tone trainer.
-  await go(page, '#/pronunciacion');
-  await shot(page, '07-pronunciacion-tabla');
-  await go(page, '#/pronunciacion/tonos');
-  await page.getByTestId('tone-play').click();
-  await page.getByTestId('tone-options').getByRole('button').first().click();
-  await expect(page.getByTestId('tone-result')).toBeVisible();
-  await shot(page, '08-entrenador-tonos');
+  // A review session built from the words just learned.
+  await page.goto(new URL('#/practicar', baseURL).href);
+  await shot(page, '20-practicar');
+  await page.getByTestId('hub-repaso').click();
+  await expect(page.getByTestId('player')).toBeVisible();
+  for (let k = 0; k < 40 && (await page.getByTestId('player').isVisible()); k++) {
+    await answer(page);
+    if (k === 0) await shot(page, '21-repaso');
+    await page.getByTestId('continue').click();
+  }
+  await expect(page.getByTestId('summary')).toBeVisible();
+  await page.getByTestId('summary-continue').click();
 
-  await go(page, '#/hablar');
-  await shot(page, '09-hablar');
-  await go(page, '#/hablar/shadowing');
-  await shot(page, '10-shadowing');
+  for (const [h, name] of [['#/palabras', '22-palabras'], ['#/mas', '23-mas'], ['#/como-funciona', '24-como-funciona'], ['#/ajustes', '25-ajustes'], ['#/progreso', '26-progreso']]) {
+    await page.goto(new URL(h, baseURL).href);
+    await page.waitForTimeout(250);
+    await shot(page, name);
+  }
 
-  await go(page, '#/dialogos');
-  await shot(page, '11-dialogos');
-  await go(page, '#/dialogos/compras');
-  await page.locator('.tok', { hasText: '苹果' }).first().click();
-  await expect(page.getByTestId('token-sheet')).toContainText('manzana');
-  await shot(page, '12-dialogo-compras');
-  await page.getByTestId('token-sheet').getByRole('button', { name: 'Cerrar' }).click();
-
-  // 4. Add a class word (pinyin is filled in automatically).
-  await go(page, '#/clase');
-  await page.locator('input[name=hanzi]').fill('书法');
-  await expect(page.locator('input[name=pinyin]')).toHaveValue('shū fǎ');
-  await page.locator('input[name=es]').fill('caligrafía');
-  await page.getByRole('button', { name: 'Añadir palabra' }).click();
-  await expect(page.getByText('«书法» añadida')).toBeVisible();
-  await shot(page, '13-palabras-de-clase');
-
-  // 5. Export a backup.
-  await go(page, '#/progreso');
-  const [download] = await Promise.all([page.waitForEvent('download'), page.getByTestId('export').click()]);
-  const path = `${SHOTS}/../e2e-backup.json`;
-  await download.saveAs(path);
-  const backup = JSON.parse(readFileSync(path, 'utf8'));
-  expect(backup.kind).toBe('chino-hsk1-backup');
-  expect(Object.keys(backup.state.cards).length).toBeGreaterThanOrEqual(3);
-  expect(backup.state.classWords[0].hanzi).toBe('书法');
-  expect(backup.state.settings.academyUrl).toBe('');
-  await shot(page, '14-progreso');
-
-  await go(page, '#/ajustes');
-  await shot(page, '15-ajustes');
-  await go(page, '#/ayuda');
-  await shot(page, '16-ayuda');
-  await go(page, '#/mas');
-  await shot(page, '17-mas');
-
-  // 6. Offline: reload with the network off; the service worker must serve everything.
-  await page.evaluate(async () => { await navigator.serviceWorker.ready; });
+  // Offline reload: the service worker serves everything, progress persists.
+  await page.goto(new URL('#/', baseURL).href);
   await page.reload();
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
   await context.setOffline(true);
-  await page.goto(new URL('#/', baseURL).href);
   await page.reload();
-  await expect(page.getByRole('heading', { name: /Chino HSK1/ })).toBeVisible();
-  await expect(page.getByTestId('due-count')).toBeVisible();
-  await go(page, '#/caracteres/学');
-  await expect(page.locator('[data-testid=writer] svg path').first()).toBeAttached({ timeout: 10_000 });
-  await go(page, '#/clase');
-  await expect(page.getByText('书法').first()).toBeVisible(); // progress survived the reload
-  await go(page, '#/');
-  await shot(page, '18-sin-conexion');
+  await expect(page.locator('[data-lesson="u1-l0"] .node.done')).toBeVisible();
+  await page.locator('a[data-lesson="u1-l0"]').click();
+  await expect(page.getByTestId('player')).toBeVisible({ timeout: 10_000 });
+  await answer(page); // the lesson works offline (stroke data, audio buttons, content)
+  await shot(page, '27-sin-conexion-leccion');
   await context.setOffline(false);
-
   expect(errors).toEqual([]);
+});
+
+test('placement: start at lesson 5 of the book', async ({ page, baseURL }) => {
+  await page.goto(baseURL!);
+  for (let k = 0; k < 4; k++) await page.getByTestId('onb-next').click();
+  await page.getByTestId('placement-select').selectOption('5');
+  await page.getByRole('button', { name: 'Empezar en la lección 5' }).click();
+  await expect(page.locator('[data-current="true"] [data-lesson="u5-l0"]')).toBeVisible();
+  await expect(page.locator('[data-lesson="u3-l0"] .node.open')).toBeVisible();
+  await shot(page, '28-nivel-leccion-5');
 });
