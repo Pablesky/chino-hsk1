@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dev-dist/
+src/data/gen/
+public/strokes/
+test-results/
+playwright-report/
+docs/e2e-backup.json
+.DS_Store
+*.log
+.env*
+.claude/

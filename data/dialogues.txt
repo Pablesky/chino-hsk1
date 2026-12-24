@@ -1,0 +1,73 @@
+# Diálogos originales (c) 2026, licencia CC BY 4.0. Solo vocabulario de nivel HSK1.
+# Cabecera: ## id | título | tema | nombre A | nombre B
+# Línea:    A: frase en chino | traducción
+## saludos | Saludos | saludos | 小明 | 王老师
+A: 王老师，您好！ | ¡Hola, profesor Wang!
+B: 你好！你叫什么名字？ | ¡Hola! ¿Cómo te llamas?
+A: 我叫小明。 | Me llamo Xiao Ming.
+B: 你是哪国人？ | ¿De qué país eres?
+A: 我是西班牙人。 | Soy español.
+B: 很高兴认识你！ | ¡Encantado de conocerte!
+A: 我也很高兴认识您。老师再见！ | Yo también estoy encantado de conocerle. ¡Adiós, profesor!
+B: 再见！ | ¡Adiós!
+## numeros | Números y teléfono | numeros | 小明 | 李小姐
+A: 李小姐，你的电话是多少？ | Señorita Li, ¿cuál es tu número de teléfono?
+B: 我的手机是一三九，二八七六，五零四一。 | Mi móvil es 139 2876 5041.
+A: 对不起，请再说一次。 | Perdona, repítelo, por favor.
+B: 一三九，二八七六，五零四一。 | 139 2876 5041.
+A: 好，谢谢！你家有几口人？ | Vale, ¡gracias! ¿Cuántos sois en tu familia?
+B: 我家有四口人。 | En mi familia somos cuatro.
+## fecha-hora | Fecha y hora | tiempo | 小明 | 大卫
+A: 今天几月几号？ | ¿Qué fecha es hoy?
+B: 今天十二月二十四号，星期四。 | Hoy es jueves, 24 de diciembre.
+A: 现在几点？ | ¿Qué hora es?
+B: 现在十点二十分。 | Son las diez y veinte.
+A: 我们几点去看电影？ | ¿A qué hora vamos al cine?
+B: 下午三点半，怎么样？ | A las tres y media de la tarde, ¿qué te parece?
+A: 好！三点我在电影院门口等你。 | ¡Vale! A las tres te espero en la puerta del cine.
+## familia | La familia | familia | 李小姐 | 小明
+A: 小明，这是你的家人吗？ | Xiao Ming, ¿esta es tu familia?
+B: 是。这是我爸爸，这是我妈妈。 | Sí. Este es mi padre y esta es mi madre.
+A: 你爸爸做什么工作？ | ¿En qué trabaja tu padre?
+B: 他是医生，在医院工作。 | Es médico, trabaja en un hospital.
+A: 这个小孩儿是谁？ | ¿Quién es este niño?
+B: 他是我弟弟，今年八岁。 | Es mi hermano menor; tiene ocho años.
+A: 你弟弟真可爱！ | ¡Tu hermano es muy mono!
+## comida | En el restaurante | comida | 服务员 | 小明
+A: 您好！请坐。您想吃什么？ | ¡Hola! Siéntese. ¿Qué desea comer?
+B: 我要一个米饭和一个菜。 | Quiero un arroz y un plato.
+A: 您想喝什么？ | ¿Qué desea beber?
+B: 请给我一杯茶。 | Póngame un té, por favor.
+A: 好的。还要别的吗？ | Muy bien. ¿Algo más?
+B: 不要了，谢谢。 | Nada más, gracias.
+A: 不客气。 | De nada.
+## compras | De compras | compras | 小明 | 商店的人
+A: 你好！这个苹果多少钱？ | ¡Hola! ¿Cuánto cuesta esta manzana?
+B: 一个三块。 | Tres yuanes cada una.
+A: 太贵了！能便宜一点儿吗？ | ¡Es demasiado cara! ¿Me lo puede dejar un poco más barato?
+B: 两块五，行吗？ | Dos cincuenta, ¿vale?
+A: 行。我买五个。 | Vale. Me llevo cinco.
+B: 一共十二块五。 | Son doce cincuenta en total.
+A: 给你钱。谢谢！ | Aquí tiene el dinero. ¡Gracias!
+## tiempo | Qué tiempo hace | clima | 妈妈 | 小明
+A: 小明，今天天气怎么样？ | Xiao Ming, ¿qué tiempo hace hoy?
+B: 今天很冷，外边下雨了。 | Hoy hace mucho frío; fuera está lloviendo.
+A: 明天呢？ | ¿Y mañana?
+B: 明天不下雨，天气很好。 | Mañana no llueve, hará muy buen tiempo.
+A: 太好了！明天我们去公园吧。 | ¡Genial! Mañana vamos al parque.
+## lugares | ¿Dónde está? | direcciones | 小明 | 女士
+A: 请问，火车站在哪儿？ | Perdone, ¿dónde está la estación de tren?
+B: 火车站在前面，不远。 | La estación está ahí delante, no está lejos.
+A: 我怎么去？ | ¿Cómo voy?
+B: 你走路去，前面路口往右走。 | Vaya andando; en el cruce de delante, gire a la derecha.
+A: 要几分钟？ | ¿Cuántos minutos se tarda?
+B: 十分钟。 | Diez minutos.
+A: 谢谢您！ | ¡Muchas gracias!
+B: 没关系。 | No hay de qué.
+## clase | En clase | estudios | 王老师 | 小明
+A: 同学们好！现在上课。 | ¡Buenos días, chicos! Empieza la clase.
+B: 老师好！ | ¡Buenos días, profesor!
+A: 请打开书，看第二十页。 | Abrid el libro por la página veinte.
+B: 老师，这个字怎么读？ | Profesor, ¿cómo se lee este carácter?
+A: 这个字读"喝"，喝水的"喝"。 | Se lee «hē», el «hē» de «beber agua».
+B: 我明白了，谢谢老师！ | ¡Entendido, gracias, profesor!

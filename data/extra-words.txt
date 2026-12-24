@@ -1,0 +1,34 @@
+# Palabras fuera de HSK1 que aparecen en frases o diálogos (no se estudian como tarjetas).
+# Formato igual que words.txt.
+小明 | Xiǎo Míng | s. | nombres | Xiao Ming (nombre propio)
+王 | Wáng | s. | nombres | Wang (apellido)
+李 | Lǐ | s. | nombres | Li (apellido)
+大卫 | Dà wèi | s. | nombres | David
+白白 | Bái bái | s. | nombres | Baibai (nombre de un gato)
+西班牙 | Xī bān yá | s. | lugares | España
+公园 | gōng yuán | s. | lugares | parque
+可爱 | kě ài | adj. | descripcion | mono, adorable
+一共 | yí gòng | adv. | compras | en total
+服务员 | fú wù yuán | s. | personas | camarero, dependiente
+开始 | kāi shǐ | v. | acciones | empezar
+每天 | měi tiān | s. | tiempo | cada día
+每 | měi | pron. | gramatica | cada
+冬天 | dōng tiān | s. | clima | invierno
+太阳 | tài yáng | s. | clima | sol
+银行 | yín háng | s. | lugares | banco
+往 | wǎng | prep. | direcciones | hacia
+离 | lí | prep. | direcciones | (distancia) de
+接 | jiē | v. | acciones | recoger (a alguien)
+懂 | dǒng | v. | estudios | entender
+快乐 | kuài lè | adj. | emociones | feliz
+教室 | jiào shì | s. | estudios | aula
+台 | tái | clas. | gramatica | clasificador de aparatos
+节 | jié | clas. | estudios | clasificador de clases (一节课)
+张 | zhāng | clas. | gramatica | clasificador de cosas planas (mesa, billete)
+把 | bǎ | clas. | gramatica | clasificador de sillas y objetos con mango
+条 | tiáo | clas. | gramatica | clasificador de cosas largas (calle)
+长 | cháng | adj. | descripcion | largo
+姐妹 | jiě mèi | s. | familia | hermanas
+得 | de | part. | gramatica | partícula de complemento (跑得快 = correr rápido)
+下面 | xià mian | s. | direcciones | debajo, abajo
+谢 | xiè | v. | saludos | agradecer

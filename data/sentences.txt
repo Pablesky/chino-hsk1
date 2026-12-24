@@ -1,0 +1,672 @@
+# Frases de ejemplo originales (c) 2026, licencia CC BY 4.0.
+# Formato: palabra | frase en chino | traducción
+# Un carácter seguido de {pinyin} fija su lectura (polifónicos). El pinyin del resto se genera en scripts/build-data.mjs.
+爱 | 我爱我的家人。 | Quiero mucho a mi familia.
+爱 | 妈妈很爱喝茶。 | A mamá le encanta beber té.
+八 | 我八点去学校。 | Voy al colegio a las ocho.
+爸爸 | 我爸爸是医生。 | Mi padre es médico.
+爸爸 | 爸爸在家里看电视。 | Papá está viendo la tele en casa.
+杯子 | 这个杯子很漂亮。 | Este vaso es muy bonito.
+北京 | 他住在北京。 | Él vive en Pekín.
+北京 | 你去过北京吗？ | ¿Has estado en Pekín?
+本 | 我买了三本书。 | He comprado tres libros.
+不 | 我不是老师。 | No soy profesor.
+不 | 今天不冷。 | Hoy no hace frío.
+不客气 | 谢谢你！——不客气。 | ¡Gracias! —De nada.
+菜 | 这个菜很好吃。 | Este plato está muy rico.
+茶 | 你想喝茶吗？ | ¿Quieres beber té?
+吃 | 我们中午吃米饭。 | A mediodía comemos arroz.
+吃 | 你想吃什么？ | ¿Qué quieres comer?
+出租车 | 我们坐出租车去吧。 | Vamos en taxi.
+打电话 | 晚上我给妈妈打电话。 | Por la noche llamo a mamá por teléfono.
+大 | 你家大吗？ | ¿Tu casa es grande?
+大 | 你多大了？ | ¿Cuántos años tienes?
+的 | 这是我的书。 | Este es mi libro.
+的 | 她是我的中国朋友。 | Ella es mi amiga china.
+点 | 现在几点？ | ¿Qué hora es?
+点 | 现在三点十分。 | Son las tres y diez.
+电脑 | 我的电脑在桌子上。 | Mi ordenador está en la mesa.
+电视 | 我不喜欢看电视。 | No me gusta ver la tele.
+电影 | 我们明天去看电影吧。 | Vamos a ver una película mañana.
+东西 | 你想买什么东西？ | ¿Qué cosas quieres comprar?
+都 | 我们都是学生。 | Todos nosotros somos estudiantes.
+都 | 他们都喜欢吃饺子。 | A todos ellos les gustan los jiaozi.
+读 | 请读一下儿这个字。 | Por favor, lee este carácter.
+对不起 | 对不起，我来晚了。 | Perdón, he llegado tarde.
+对不起 | 对不起！——没关系。 | ¡Lo siento! —No pasa nada.
+多 | 商店里人很多。 | En la tienda hay mucha gente.
+多 | 你女儿多大了？ | ¿Cuántos años tiene tu hija?
+多少 | 这个杯子多少钱？ | ¿Cuánto cuesta este vaso?
+多少 | 你们班有多少学生？ | ¿Cuántos alumnos hay en vuestra clase?
+儿子 | 我儿子今年八岁。 | Mi hijo tiene ocho años.
+二 | 今天是十二月二十号。 | Hoy es 20 de diciembre.
+饭馆 | 这个饭馆的菜很好吃。 | La comida de este restaurante está muy rica.
+饭馆 | 我们去饭馆吃饭吧。 | Vamos a comer a un restaurante.
+飞机 | 我坐飞机去中国。 | Voy a China en avión.
+分钟 | 请等我五分钟。 | Espérame cinco minutos, por favor.
+分钟 | 我家到学校要十分钟。 | De mi casa al colegio se tarda diez minutos.
+高兴 | 认识你很高兴！ | ¡Encantado de conocerte!
+高兴 | 今天我很高兴。 | Hoy estoy muy contento.
+个 | 我有两个妹妹。 | Tengo dos hermanas menores.
+个 | 这个人是谁？ | ¿Quién es esta persona?
+工作 | 你在哪儿工作？ | ¿Dónde trabajas?
+工作 | 我爸爸的工作很忙。 | El trabajo de mi padre es muy ajetreado.
+狗 | 我家有一只小狗。 | En mi casa hay un perrito.
+狗 | 你喜欢狗吗？ | ¿Te gustan los perros?
+汉语 | 我在学习汉语。 | Estoy estudiando chino.
+汉语 | 你会说汉语吗？ | ¿Sabes hablar chino?
+好 | 你好！ | ¡Hola!
+好 | 今天天气很好。 | Hoy hace muy buen tiempo.
+喝 | 你想喝什么？ | ¿Qué quieres beber?
+喝 | 我想喝一杯水。 | Quiero beber un vaso de agua.
+和 | 我和妈妈去商店。 | Mamá y yo vamos a la tienda.
+和 | 我有一个哥哥和一个姐姐。 | Tengo un hermano mayor y una hermana mayor.
+很 | 我很好，谢谢。 | Estoy muy bien, gracias.
+很 | 这个苹果很大。 | Esta manzana es muy grande.
+后面 | 学校后面有一个饭馆。 | Detrás del colegio hay un restaurante.
+后面 | 猫在椅子后面。 | El gato está detrás de la silla.
+回 | 我晚上七点回家。 | Vuelvo a casa a las siete de la tarde.
+回 | 你什么时候回中国？ | ¿Cuándo vuelves a China?
+会 | 我会说一点儿汉语。 | Sé hablar un poco de chino.
+会 | 你会开车吗？ | ¿Sabes conducir?
+火车站 | 请问，火车站在哪儿？ | Perdone, ¿dónde está la estación de tren?
+火车站 | 我在火车站等你。 | Te espero en la estación de tren.
+几 | 你家有几口人？ | ¿Cuántas personas sois en tu familia?
+几 | 今天星期几？ | ¿Qué día de la semana es hoy?
+家 | 我家有四口人。 | En mi familia somos cuatro.
+家 | 我现在在家。 | Ahora estoy en casa.
+叫 | 你叫什么名字？ | ¿Cómo te llamas?
+叫 | 我叫小明。 | Me llamo Xiao Ming.
+今天 | 今天是星期一。 | Hoy es lunes.
+今天 | 今天你忙吗？ | ¿Estás ocupado hoy?
+九 | 我九点睡觉。 | Me acuesto a las nueve.
+开 | 请开门。 | Abre la puerta, por favor.
+开 | 商店几点开门？ | ¿A qué hora abre la tienda?
+看 | 我喜欢看书。 | Me gusta leer libros.
+看 | 你看，那是我的老师。 | Mira, aquella es mi profesora.
+看见 | 你看见我的手机了吗？ | ¿Has visto mi móvil?
+看见 | 我看见他了。 | Lo he visto.
+块 | 一杯茶五块钱。 | Una taza de té cuesta cinco yuanes.
+块 | 这本书三十块。 | Este libro cuesta treinta yuanes.
+来 | 你什么时候来我家？ | ¿Cuándo vienes a mi casa?
+来 | 他是从中国来的。 | Él ha venido de China.
+老师 | 我们的老师是中国人。 | Nuestra profesora es china.
+老师 | 王老师，您好！ | ¡Hola, profesor Wang!
+了 | 我吃饭了。 | Ya he comido.
+了 | 下雨了。 | Se ha puesto a llover.
+冷 | 今天很冷。 | Hoy hace mucho frío.
+冷 | 北京的冬天很冷吗？ | ¿Hace mucho frío en invierno en Pekín?
+里 | 你的书在书包里。 | Tu libro está en la mochila.
+里 | 商店里有很多人。 | En la tienda hay mucha gente.
+零 | 我的电话是六零八。 | Mi teléfono es seis, cero, ocho.
+六 | 我六点起床。 | Me levanto a las seis.
+妈妈 | 我妈妈是老师。 | Mi madre es profesora.
+妈妈 | 妈妈在做饭。 | Mamá está cocinando.
+吗 | 你是学生吗？ | ¿Eres estudiante?
+吗 | 你喜欢喝茶吗？ | ¿Te gusta beber té?
+买 | 我想买一个苹果。 | Quiero comprar una manzana.
+买 | 你买了什么？ | ¿Qué has comprado?
+猫 | 我喜欢猫。 | Me gustan los gatos.
+猫 | 猫在桌子下面。 | El gato está debajo de la mesa.
+没 | 我没看见他。 | No lo he visto.
+没 | 我今天没去学校。 | Hoy no he ido al colegio.
+没关系 | 对不起！——没关系。 | ¡Perdón! —No importa.
+米饭 | 我想吃米饭。 | Quiero comer arroz.
+米饭 | 中国人常常吃米饭。 | Los chinos comen arroz a menudo.
+名字 | 你叫什么名字？ | ¿Cómo te llamas?
+名字 | 你朋友的名字是什么？ | ¿Cómo se llama tu amigo?
+明天 | 明天见！ | ¡Hasta mañana!
+明天 | 明天你去哪儿？ | ¿Adónde vas mañana?
+哪 | 你是哪国人？ | ¿De qué país eres?
+哪 | 你想要哪个？ | ¿Cuál quieres?
+那 | 那是什么？ | ¿Qué es eso?
+那 | 那个人是我的老师。 | Aquella persona es mi profesor.
+呢 | 我很好，你呢？ | Yo estoy muy bien, ¿y tú?
+呢 | 我的手机呢？ | ¿Y mi móvil? (¿Dónde está?)
+能 | 我明天能来。 | Mañana puedo venir.
+能 | 这儿能坐吗？ | ¿Se puede sentar uno aquí?
+你 | 你好吗？ | ¿Qué tal estás?
+你 | 我认识你。 | Te conozco.
+年 | 今年是二零二七年。 | Este año es 2027.
+年 | 我学习汉语一年了。 | Llevo un año estudiando chino.
+女儿 | 他有一个女儿。 | Él tiene una hija.
+女儿 | 我女儿喜欢猫。 | A mi hija le gustan los gatos.
+朋友 | 他是我的好朋友。 | Él es mi buen amigo.
+朋友 | 我有很多中国朋友。 | Tengo muchos amigos chinos.
+漂亮 | 你的衣服很漂亮。 | Tu ropa es muy bonita.
+漂亮 | 她女儿很漂亮。 | Su hija es muy guapa.
+苹果 | 我每天吃一个苹果。 | Me como una manzana al día.
+苹果 | 苹果多少钱？ | ¿Cuánto cuestan las manzanas?
+七 | 我们七点吃晚饭。 | Cenamos a las siete.
+前面 | 学校前面有一个商店。 | Delante del colegio hay una tienda.
+前面 | 前面那个人是谁？ | ¿Quién es esa persona de delante?
+钱 | 我没有钱了。 | Me he quedado sin dinero.
+钱 | 这个多少钱？ | ¿Cuánto cuesta esto?
+请 | 请喝茶。 | Tome té, por favor.
+请 | 请问，你是王老师吗？ | Perdone, ¿es usted el profesor Wang?
+去 | 你去哪儿？ | ¿Adónde vas?
+去 | 我想去中国。 | Quiero ir a China.
+热 | 今天太热了！ | ¡Hoy hace demasiado calor!
+热 | 我想喝热水。 | Quiero beber agua caliente.
+人 | 你是哪国人？ | ¿De qué país eres?
+人 | 我家有五口人。 | En mi familia somos cinco.
+认识 | 很高兴认识你。 | Encantado de conocerte.
+认识 | 你认识他吗？ | ¿Lo conoces?
+日 | 九月一日我去中国。 | El 1 de septiembre voy a China.
+三 | 我有三个朋友。 | Tengo tres amigos.
+商店 | 我去商店买东西。 | Voy a la tienda a comprar cosas.
+商店 | 那个商店很大。 | Esa tienda es muy grande.
+上 | 书在桌子上。 | El libro está encima de la mesa.
+上 | 上个月我很忙。 | El mes pasado estuve muy ocupado.
+上午 | 上午我去学校。 | Por la mañana voy al colegio.
+上午 | 明天上午你在家吗？ | ¿Estás en casa mañana por la mañana?
+少 | 今天商店里人很少。 | Hoy hay muy poca gente en la tienda.
+少 | 我会的汉字很少。 | Sé muy pocos caracteres.
+什么 | 这是什么？ | ¿Qué es esto?
+什么 | 你想吃什么？ | ¿Qué quieres comer?
+十 | 我儿子十岁。 | Mi hijo tiene diez años.
+时候 | 你什么时候回家？ | ¿Cuándo vuelves a casa?
+时候 | 我吃饭的时候不看手机。 | Cuando como no miro el móvil.
+是 | 我是西班牙人。 | Soy español.
+是 | 他是我的老师。 | Él es mi profesor.
+书 | 这本书很好看。 | Este libro es muy interesante.
+书 | 我在看书。 | Estoy leyendo un libro.
+谁 | 他是谁？ | ¿Quién es él?
+谁 | 这是谁的书？ | ¿De quién es este libro?
+水 | 我想喝水。 | Quiero beber agua.
+水 | 请给我一杯水。 | Deme un vaso de agua, por favor.
+水果 | 我喜欢吃水果。 | Me gusta comer fruta.
+水果 | 水果店在哪儿？ | ¿Dónde está la frutería?
+睡觉 | 我十一点睡觉。 | Me acuesto a las once.
+睡觉 | 他在睡觉。 | Está durmiendo.
+说话 | 请不要说话。 | Por favor, no habléis.
+说话 | 我想跟你说话。 | Quiero hablar contigo.
+四 | 我家有四口人。 | En mi familia somos cuatro.
+岁 | 你几岁了？ | ¿Cuántos años tienes? (a un niño)
+岁 | 我女儿五岁。 | Mi hija tiene cinco años.
+他 | 他是我哥哥。 | Él es mi hermano mayor.
+她 | 她是我的同学。 | Ella es mi compañera de clase.
+太 | 太好了！ | ¡Genial!
+太 | 这个太贵了。 | Esto es demasiado caro.
+天气 | 今天天气怎么样？ | ¿Qué tiempo hace hoy?
+天气 | 明天天气很好。 | Mañana hará muy buen tiempo.
+听 | 我喜欢听歌。 | Me gusta escuchar canciones.
+听 | 请听我说。 | Escúchame, por favor.
+同学 | 他是我的同学。 | Es mi compañero de clase.
+同学 | 同学们，你们好！ | ¡Hola a todos, chicos!
+喂 | 喂，你好！ | ¿Diga? ¡Hola!
+喂 | 喂，你在哪儿？ | ¿Sí? ¿Dónde estás?
+我 | 我是学生。 | Soy estudiante.
+我们 | 我们是好朋友。 | Somos buenos amigos.
+我们 | 我们一起去吧！ | ¡Vamos juntos!
+五 | 我五点下班。 | Salgo del trabajo a las cinco.
+喜欢 | 我喜欢学习汉语。 | Me gusta estudiar chino.
+喜欢 | 你喜欢什么水果？ | ¿Qué fruta te gusta?
+下 | 猫在桌子下。 | El gato está debajo de la mesa.
+下 | 下个星期我去北京。 | La semana que viene voy a Pekín.
+下午 | 下午我去商店。 | Por la tarde voy a la tienda.
+下午 | 我们下午三点见。 | Nos vemos a las tres de la tarde.
+下雨 | 明天会下雨吗？ | ¿Lloverá mañana?
+下雨 | 外边在下雨。 | Fuera está lloviendo.
+先生 | 王先生是医生。 | El señor Wang es médico.
+先生 | 先生，您要喝什么？ | Señor, ¿qué desea beber?
+现在 | 现在几点？ | ¿Qué hora es ahora?
+现在 | 我现在很忙。 | Ahora estoy muy ocupado.
+想 | 我想去中国。 | Quiero ir a China.
+想 | 我很想妈妈。 | Echo mucho de menos a mamá.
+小 | 这个房间很小。 | Esta habitación es muy pequeña.
+小 | 我家有一只小猫。 | En mi casa hay un gatito.
+小姐 | 李小姐是我的同学。 | La señorita Li es mi compañera de clase.
+小姐 | 小姐，请问洗手间在哪儿？ | Señorita, perdone, ¿dónde está el baño?
+些 | 这些是我的书。 | Estos son mis libros.
+些 | 那些人是谁？ | ¿Quiénes son esas personas?
+写 | 你会写汉字吗？ | ¿Sabes escribir caracteres chinos?
+写 | 请写你的名字。 | Escribe tu nombre, por favor.
+谢谢 | 谢谢你！ | ¡Gracias!
+谢谢 | 谢谢老师！ | ¡Gracias, profesor!
+星期 | 今天星期几？ | ¿Qué día es hoy?
+星期 | 我星期六不上班。 | Los sábados no trabajo.
+学生 | 我是学生。 | Soy estudiante.
+学生 | 他们都是中国学生。 | Todos ellos son estudiantes chinos.
+学习 | 我在学习汉语。 | Estoy estudiando chino.
+学习 | 你喜欢学习吗？ | ¿Te gusta estudiar?
+学校 | 我们的学校很大。 | Nuestro colegio es muy grande.
+学校 | 我八点去学校。 | Voy al colegio a las ocho.
+一 | 一、二、三，开始！ | Uno, dos, tres, ¡ya!
+一 | 我有一个女儿。 | Tengo una hija.
+衣服 | 我想买一件衣服。 | Quiero comprarme una prenda de ropa.
+衣服 | 这件衣服太贵了。 | Esta prenda es demasiado cara.
+医生 | 我妈妈是医生。 | Mi madre es médica.
+医生 | 你想做医生吗？ | ¿Quieres ser médico?
+医院 | 他在医院工作。 | Él trabaja en un hospital.
+医院 | 医院在哪儿？ | ¿Dónde está el hospital?
+椅子 | 请坐在椅子上。 | Siéntate en la silla, por favor.
+椅子 | 这个房间里有四把椅子。 | En esta habitación hay cuatro sillas.
+有 | 我有一个哥哥。 | Tengo un hermano mayor.
+有 | 桌子上有一本书。 | Encima de la mesa hay un libro.
+月 | 我的生日是五月。 | Mi cumpleaños es en mayo.
+月 | 这个月我很忙。 | Este mes estoy muy ocupado.
+再见 | 老师再见！ | ¡Adiós, profesor!
+再见 | 明天见，再见！ | Hasta mañana, ¡adiós!
+在 | 你在哪儿？ | ¿Dónde estás?
+在 | 我在家里看书。 | Leo en casa.
+怎么 | 这个字怎么读？ | ¿Cómo se lee este carácter?
+怎么 | 你怎么去学校？ | ¿Cómo vas al colegio?
+怎么样 | 你的汉语怎么样？ | ¿Qué tal tu chino?
+怎么样 | 我们去看电影，怎么样？ | Vamos al cine, ¿qué te parece?
+这 | 这是我妈妈。 | Esta es mi madre.
+这 | 这个多少钱？ | ¿Cuánto cuesta esto?
+中国 | 我想去中国。 | Quiero ir a China.
+中国 | 他是中国人。 | Él es chino.
+中午 | 中午我们吃米饭。 | A mediodía comemos arroz.
+中午 | 你中午在哪儿吃饭？ | ¿Dónde comes a mediodía?
+住 | 你住在哪儿？ | ¿Dónde vives?
+住 | 我住在北京。 | Vivo en Pekín.
+桌子 | 书在桌子上。 | El libro está encima de la mesa.
+桌子 | 这张桌子很大。 | Esta mesa es muy grande.
+字 | 这个字怎么写？ | ¿Cómo se escribe este carácter?
+字 | 你会写多少个字？ | ¿Cuántos caracteres sabes escribir?
+昨天 | 昨天我去商店了。 | Ayer fui a la tienda.
+昨天 | 昨天是星期天。 | Ayer fue domingo.
+坐 | 请坐！ | ¡Siéntese, por favor!
+坐 | 我坐出租车去。 | Voy en taxi.
+做 | 你在做什么？ | ¿Qué estás haciendo?
+做 | 妈妈在做饭。 | Mamá está cocinando.
+吧 | 我们走吧！ | ¡Vámonos!
+白天 | 白天我在公司工作。 | Durante el día trabajo en la empresa.
+百 | 这个电脑三千五百块。 | Este ordenador cuesta 3500 yuanes.
+半 | 现在八点半。 | Son las ocho y media.
+包子 | 早上我吃了两个包子。 | Por la mañana me comí dos baozi.
+边 | 你坐这边，我坐那边。 | Tú siéntate en este lado y yo en aquel.
+便宜 | 这个苹果很便宜。 | Esta manzana es muy barata.
+便宜 | 能便宜一点儿吗？ | ¿Puede bajarme un poco el precio?
+病 | 他的病好了。 | Ya se ha curado de su enfermedad.
+不要 | 不要说话！ | ¡No habléis!
+唱 | 她唱得{de}很好。 | Ella canta muy bien.
+超市 | 我去超市买牛奶。 | Voy al supermercado a comprar leche.
+车 | 你的车是新的吗？ | ¿Tu coche es nuevo?
+穿 | 今天很冷，你多穿一点儿。 | Hoy hace frío, abrígate un poco más.
+大家 | 大家好！ | ¡Hola a todos!
+大学 | 我哥哥在北京上大学。 | Mi hermano mayor estudia en la universidad en Pekín.
+大学生 | 我姐姐是大学生。 | Mi hermana mayor es universitaria.
+到 | 我们到了！ | ¡Ya hemos llegado!
+到 | 我早上八点到公司。 | Llego a la empresa a las ocho de la mañana.
+弟弟 | 我弟弟今年十岁。 | Mi hermano menor tiene diez años.
+第 | 这是我第一次来中国。 | Es la primera vez que vengo a China.
+电话 | 你的电话是多少？ | ¿Cuál es tu número de teléfono?
+电影院 | 电影院在商场里边。 | El cine está dentro del centro comercial.
+店 | 这个店的包子很好吃。 | Los baozi de esta tienda están muy ricos.
+读书 | 我喜欢在家里读书。 | Me gusta leer en casa.
+对 | 你说得{de}对。 | Tienes razón.
+饭 | 我们一起去吃饭吧。 | Vamos a comer juntos.
+饭店 | 这个饭店的菜很贵。 | La comida de este restaurante es muy cara.
+房间 | 我的房间不大。 | Mi habitación no es grande.
+非常 | 今天非常热。 | Hoy hace muchísimo calor.
+分 | 现在差五分八点。 | Son las ocho menos cinco.
+哥哥 | 我哥哥在公司工作。 | Mi hermano mayor trabaja en una empresa.
+歌 | 这个歌很好听。 | Esta canción es muy bonita.
+给 | 请给我一杯茶。 | Deme una taza de té, por favor.
+给 | 我给你打电话。 | Te llamo por teléfono.
+公司 | 你在哪个公司工作？ | ¿En qué empresa trabajas?
+贵 | 这件衣服太贵了！ | ¡Esta prenda es demasiado cara!
+国 | 你是哪国人？ | ¿De qué país eres?
+还 | 他还在睡觉。 | Todavía está durmiendo.
+孩子 | 他们有两个孩子。 | Tienen dos hijos.
+汉字 | 汉字很难写。 | Los caracteres chinos son difíciles de escribir.
+好吃 | 中国菜很好吃。 | La comida china está muy rica.
+好看 | 这个电影很好看。 | Esta película es muy buena.
+好听 | 你的名字很好听。 | Tu nombre suena muy bonito.
+好玩儿 | 北京很好玩儿。 | Pekín es muy divertido.
+号 | 今天几号？ | ¿A qué día estamos hoy?
+后 | 下课后我们去吃饭。 | Después de clase vamos a comer.
+火车 | 我们坐火车去北京。 | Vamos a Pekín en tren.
+鸡蛋 | 我早上吃两个鸡蛋。 | Por la mañana me como dos huevos.
+家人 | 我很想我的家人。 | Echo mucho de menos a mi familia.
+见 | 明天见！ | ¡Hasta mañana!
+件 | 我买了一件衣服。 | Me he comprado una prenda de ropa.
+饺子 | 我们晚上吃饺子吧。 | Esta noche cenemos jiaozi.
+姐姐 | 我姐姐很漂亮。 | Mi hermana mayor es muy guapa.
+今年 | 你今年多大？ | ¿Cuántos años tienes este año?
+觉得 | 我觉得汉语不难。 | Creo que el chino no es difícil.
+开车 | 我爸爸开车去上班。 | Mi padre va a trabajar en coche.
+看病 | 我今天去医院看病。 | Hoy voy al médico.
+可以 | 我可以坐这儿吗？ | ¿Puedo sentarme aquí?
+课 | 今天我们有三节课。 | Hoy tenemos tres clases.
+口 | 我家有三口人。 | En mi familia somos tres.
+两 | 我要两个包子。 | Quiero dos baozi.
+卖 | 这个店卖水果。 | Esta tienda vende fruta.
+忙 | 你今天忙吗？ | ¿Estás ocupado hoy?
+没有 | 我没有钱。 | No tengo dinero.
+没有 | 我还没有吃饭。 | Todavía no he comido.
+妹妹 | 我妹妹是小学生。 | Mi hermana menor es alumna de primaria.
+们 | 同学们好！ | ¡Hola, chicos!
+面包 | 早上我吃面包，喝牛奶。 | Por la mañana como pan y bebo leche.
+面条儿 | 我想吃面条儿。 | Quiero comer fideos.
+明年 | 明年我想去中国。 | El año que viene quiero ir a China.
+哪儿 | 你去哪儿？ | ¿Adónde vas?
+哪里 | 你住在哪里？ | ¿Dónde vives?
+哪些 | 你喜欢哪些水果？ | ¿Qué frutas te gustan?
+那边 | 洗手间在那边。 | El baño está por allí.
+那儿 | 你的书在那儿。 | Tu libro está ahí.
+那里 | 那里有一个超市。 | Allí hay un supermercado.
+那些 | 那些书是谁的？ | ¿De quién son esos libros?
+男 | 我们的老师是男的。 | Nuestro profesor es un hombre.
+男朋友 | 她有男朋友吗？ | ¿Tiene novio?
+你们 | 你们好！ | ¡Hola a todos! (a vosotros)
+您 | 您好！ | ¡Hola! (de usted)
+您 | 您叫什么名字？ | ¿Cómo se llama usted?
+牛奶 | 我早上喝牛奶。 | Por la mañana bebo leche.
+女 | 我们的老师是女的。 | Nuestra profesora es una mujer.
+女朋友 | 这是我的女朋友。 | Esta es mi novia.
+女士 | 王女士，您好！ | ¡Buenos días, señora Wang!
+起床 | 我每天六点起床。 | Me levanto todos los días a las seis.
+千 | 这个手机两千块。 | Este móvil cuesta dos mil yuanes.
+前 | 三年前我去了北京。 | Hace tres años fui a Pekín.
+请问 | 请问，超市在哪儿？ | Perdone, ¿dónde está el supermercado?
+去年 | 去年我开始学习汉语。 | El año pasado empecé a estudiar chino.
+上班 | 我爸爸八点上班。 | Mi padre entra a trabajar a las ocho.
+上课 | 我们九点上课。 | Empezamos la clase a las nueve.
+上学 | 我妹妹在小学上学。 | Mi hermana menor va a la escuela primaria.
+生病 | 我生病了，不能去上课。 | Estoy enfermo y no puedo ir a clase.
+时间 | 你明天有时间吗？ | ¿Tienes tiempo mañana?
+事 | 我今天有事。 | Hoy tengo cosas que hacer.
+手机 | 我的手机是新的。 | Mi móvil es nuevo.
+书店 | 学校旁边有一个书店。 | Al lado del colegio hay una librería.
+睡 | 你睡得{de}好吗？ | ¿Has dormido bien?
+说 | 你说什么？ | ¿Qué dices?
+说 | 请再说一次。 | Repítelo, por favor.
+他们 | 他们是我的同学。 | Ellos son mis compañeros de clase.
+它 | 这是我的猫，它叫白白。 | Este es mi gato; se llama Baibai.
+它们 | 我有两只狗，它们都很小。 | Tengo dos perros y los dos son pequeños.
+她们 | 她们是姐妹。 | Ellas son hermanas.
+天 | 我每天学习汉语。 | Estudio chino todos los días.
+听见 | 你听见了吗？ | ¿Lo has oído?
+外 | 门外有一个人。 | Hay una persona al otro lado de la puerta.
+外边 | 外边很冷。 | Fuera hace mucho frío.
+玩 | 我们去公园玩吧！ | ¡Vamos a jugar al parque!
+晚 | 太晚了，我们回家吧。 | Es demasiado tarde, volvamos a casa.
+晚饭 | 我们七点吃晚饭。 | Cenamos a las siete.
+晚上 | 晚上我在家看书。 | Por la noche leo en casa.
+问 | 我可以问你一个问题吗？ | ¿Puedo hacerte una pregunta?
+问题 | 你有问题吗？ | ¿Tienes alguna pregunta?
+午饭 | 你午饭吃了什么？ | ¿Qué has comido a mediodía?
+下班 | 你几点下班？ | ¿A qué hora sales del trabajo?
+下课 | 下课了！ | ¡Se acabó la clase!
+小朋友 | 小朋友，你几岁了？ | Pequeño, ¿cuántos años tienes?
+小时 | 我每天学习一个小时。 | Estudio una hora al día.
+小学 | 我儿子在小学上学。 | Mi hijo va a la escuela primaria.
+小学生 | 我女儿是小学生。 | Mi hija es alumna de primaria.
+新 | 这是我的新手机。 | Este es mi móvil nuevo.
+星期日 | 星期日我不工作。 | Los domingos no trabajo.
+星期天 | 星期天我们去看电影吧。 | El domingo vamos al cine.
+休息 | 你累了，休息一下儿吧。 | Estás cansado, descansa un poco.
+学 | 我在学汉语。 | Estoy aprendiendo chino.
+雪 | 北京下雪了。 | Ha nevado en Pekín.
+要 | 你要什么？ | ¿Qué quieres?
+要 | 明天我要去北京。 | Mañana voy a ir a Pekín.
+也 | 我也是学生。 | Yo también soy estudiante.
+一半 | 我吃了一半。 | Me he comido la mitad.
+一点儿 | 我会说一点儿汉语。 | Sé hablar un poco de chino.
+一些 | 我想买一些水果。 | Quiero comprar algo de fruta.
+有的 | 有的人喜欢喝茶，有的人喜欢喝水。 | A unos les gusta el té y a otros el agua.
+有点儿 | 今天有点儿冷。 | Hoy hace un poco de frío.
+有些 | 有些汉字很难。 | Algunos caracteres son muy difíciles.
+雨 | 外边雨很大。 | Fuera llueve mucho.
+元 | 这本书三十元。 | Este libro cuesta treinta yuanes.
+再 | 请再说一次。 | Dilo otra vez, por favor.
+早 | 老师，早！ | ¡Buenos días, profesor!
+早饭 | 你吃早饭了吗？ | ¿Has desayunado?
+早上 | 我早上七点起床。 | Me levanto a las siete de la mañana.
+找 | 你找谁？ | ¿A quién buscas?
+这边 | 请到这边来。 | Venga por aquí, por favor.
+这儿 | 我在这儿！ | ¡Estoy aquí!
+这里 | 这里是我的家。 | Esta es mi casa.
+这些 | 这些水果很便宜。 | Esta fruta es muy barata.
+真 | 你的汉语真好！ | ¡Tu chino es realmente bueno!
+正在 | 我正在吃饭。 | Estoy comiendo ahora mismo.
+知道 | 你知道他的名字吗？ | ¿Sabes cómo se llama?
+只 | 我家有一只猫。 | En mi casa hay un gato.
+中文 | 你会写中文吗？ | ¿Sabes escribir en chino?
+中学 | 我在中学工作。 | Trabajo en un instituto.
+中学生 | 我弟弟是中学生。 | Mi hermano menor es alumno de secundaria.
+做饭 | 晚上我做饭。 | Por la noche cocino yo.
+爱好 | 你的爱好是什么？ | ¿Cuál es tu afición?
+爸 | 爸，我回来了！ | ¡Papá, ya he vuelto!
+白 | 我喜欢白衣服。 | Me gusta la ropa blanca.
+班 | 我们班有二十个学生。 | En nuestra clase hay veinte alumnos.
+半年 | 我学习汉语半年了。 | Llevo medio año estudiando chino.
+半天 | 我等了你半天！ | ¡Te he estado esperando un buen rato!
+帮 | 你能帮我吗？ | ¿Puedes ayudarme?
+帮忙 | 谢谢你帮忙！ | ¡Gracias por echarme una mano!
+包 | 这个包很漂亮。 | Este bolso es muy bonito.
+杯 | 我要一杯茶。 | Quiero una taza de té.
+北 | 北京在中国的北边。 | Pekín está en el norte de China.
+北边 | 学校在医院北边。 | El colegio está al norte del hospital.
+本子 | 我的本子在书包里。 | Mi cuaderno está en la mochila.
+比 | 哥哥比我高。 | Mi hermano mayor es más alto que yo.
+别 | 别说话！ | ¡No hables!
+别的 | 你还要别的吗？ | ¿Quieres algo más?
+别人 | 别人都走了。 | Los demás ya se han ido.
+病人 | 医院里有很多病人。 | En el hospital hay muchos pacientes.
+不大 | 这个房间不大。 | Esta habitación no es muy grande.
+不对 | 这个字写得{de}不对。 | Este carácter está mal escrito.
+不用 | 不用谢！ | ¡No hace falta que me des las gracias!
+差 | 现在差十分九点。 | Son las nueve menos diez.
+常 | 我常去那个饭馆。 | Voy a menudo a ese restaurante.
+常常 | 我常常给妈妈打电话。 | Llamo a mamá a menudo.
+唱歌 | 我们一起唱歌吧！ | ¡Cantemos juntos!
+车票 | 我买了两张车票。 | He comprado dos billetes.
+车上 | 车上人很多。 | En el autobús hay mucha gente.
+车站 | 我在车站等你。 | Te espero en la parada.
+吃饭 | 我们去吃饭吧！ | ¡Vamos a comer!
+出 | 他出门了。 | Ha salido de casa.
+出来 | 你出来一下儿！ | ¡Sal un momento!
+出去 | 我们出去玩儿吧！ | ¡Salgamos a divertirnos!
+床 | 我的床很大。 | Mi cama es muy grande.
+次 | 我去过北京两次。 | He estado en Pekín dos veces.
+从 | 我从西班牙来。 | Vengo de España.
+错 | 对不起，我错了。 | Lo siento, me he equivocado.
+打 | 我们去打球吧！ | ¡Vamos a jugar a la pelota!
+打车 | 太晚了，我们打车回家吧。 | Es muy tarde, cojamos un taxi para volver a casa.
+打开 | 请打开书。 | Abrid el libro, por favor.
+打球 | 星期天我常常打球。 | Los domingos juego a menudo a la pelota.
+地 | 地上有一本书。 | Hay un libro en el suelo.
+地点 | 开会的地点在哪儿？ | ¿Dónde es la reunión?
+地方 | 这个地方很漂亮。 | Este sitio es muy bonito.
+地上 | 你的手机在地上。 | Tu móvil está en el suelo.
+地图 | 你有北京地图吗？ | ¿Tienes un mapa de Pekín?
+得到 | 他得到了一个新工作。 | Ha conseguido un trabajo nuevo.
+等 | 请等一下儿。 | Espere un momento, por favor.
+弟 | 这是我弟。 | Este es mi hermano pequeño.
+第二 | 这是我第二次来北京。 | Es la segunda vez que vengo a Pekín.
+电 | 我的手机没电了。 | Mi móvil se ha quedado sin batería.
+电视机 | 我家有一台新电视机。 | En casa tenemos un televisor nuevo.
+东 | 太阳从东边出来。 | El sol sale por el este.
+东边 | 超市在学校东边。 | El supermercado está al este del colegio.
+动 | 别动！ | ¡No te muevas!
+动作 | 这个动作很难。 | Este movimiento es muy difícil.
+饿 | 我饿了，我们去吃饭吧。 | Tengo hambre, vamos a comer.
+房子 | 他们家的房子很大。 | La casa de su familia es muy grande.
+放 | 你把书放在哪儿了？ | ¿Dónde has dejado el libro?
+放假 | 我们明天放假。 | Mañana tenemos vacaciones.
+放学 | 你几点放学？ | ¿A qué hora sales del colegio?
+飞 | 飞机飞得{de}很高。 | El avión vuela muy alto.
+风 | 今天风很大。 | Hoy hace mucho viento.
+干 | 你在干什么？ | ¿Qué estás haciendo?
+干净 | 我的房间很干净。 | Mi habitación está muy limpia.
+干什么 | 你明天干什么？ | ¿Qué haces mañana?
+高 | 我哥哥很高。 | Mi hermano mayor es muy alto.
+告诉 | 请告诉我你的电话。 | Dime tu número de teléfono, por favor.
+哥 | 哥，你去哪儿？ | Hermano, ¿adónde vas?
+跟 | 我跟朋友一起去。 | Voy con un amigo.
+工人 | 他爸爸是工人。 | Su padre es obrero.
+关 | 请关门。 | Cierra la puerta, por favor.
+关上 | 请关上门。 | Cierra la puerta, por favor.
+国家 | 中国是一个很大的国家。 | China es un país muy grande.
+国外 | 他在国外工作。 | Trabaja en el extranjero.
+过 | 我没去过中国。 | Nunca he estado en China.
+还是 | 你喝茶还是喝水？ | ¿Bebes té o agua?
+还有 | 我有一个哥哥，还有一个妹妹。 | Tengo un hermano mayor y, además, una hermana menor.
+后边 | 医院在学校后边。 | El hospital está detrás del colegio.
+后天 | 后天是我的生日。 | Pasado mañana es mi cumpleaños.
+花 | 这些花很漂亮。 | Estas flores son muy bonitas.
+话 | 我听不懂他的话。 | No entiendo lo que dice.
+坏 | 我的手机坏了。 | Se me ha roto el móvil.
+回答 | 请回答我的问题。 | Responde a mi pregunta, por favor.
+回到 | 我晚上十点回到家。 | Llego a casa a las diez de la noche.
+回家 | 我们回家吧。 | Volvamos a casa.
+回来 | 你什么时候回来？ | ¿Cuándo vuelves?
+回去 | 太晚了，我要回去了。 | Es muy tarde, me tengo que ir.
+机场 | 我去机场接朋友。 | Voy al aeropuerto a recoger a un amigo.
+机票 | 我买了去北京的机票。 | He comprado el billete de avión a Pekín.
+记 | 请记一下儿我的电话。 | Apunta mi número de teléfono, por favor.
+记得 | 你还记得我吗？ | ¿Todavía te acuerdas de mí?
+记住 | 我记住了这些汉字。 | Me he aprendido estos caracteres.
+家里 | 我家里有一只猫。 | En mi casa hay un gato.
+间 | 我家有三间房间。 | Mi casa tiene tres habitaciones.
+见面 | 我们明天见面吧。 | Veámonos mañana.
+教 | 王老师教我们汉语。 | El profesor Wang nos enseña chino.
+教学楼 | 我们的教室在教学楼里。 | Nuestra aula está en el edificio de clases.
+介绍 | 我来介绍一下儿，这是我的朋友。 | Os presento: este es mi amigo.
+姐 | 姐，你回来了！ | ¡Hermana, has vuelto!
+进 | 请进！ | ¡Pase!
+进来 | 外边很冷，快进来吧！ | Fuera hace frío, ¡entra rápido!
+进去 | 我们进去看看吧。 | Entremos a echar un vistazo.
+就 | 我马上就来。 | Vengo enseguida.
+开会 | 老师们正在开会。 | Los profesores están en una reunión.
+开玩笑 | 别生气，我开玩笑呢。 | No te enfades, estoy de broma.
+看到 | 我看到你的猫了。 | He visto a tu gato.
+考 | 你明天考什么？ | ¿De qué te examinas mañana?
+考试 | 明天我们有考试。 | Mañana tenemos examen.
+渴 | 我渴了，想喝水。 | Tengo sed, quiero beber agua.
+课本 | 请打开课本。 | Abrid el libro de texto, por favor.
+课文 | 我们一起读课文吧。 | Leamos el texto juntos.
+快 | 快来吃饭！ | ¡Ven rápido a comer!
+来到 | 我来到了北京。 | He llegado a Pekín.
+老 | 我们是老朋友。 | Somos viejos amigos.
+老人 | 公园里有很多老人。 | En el parque hay muchas personas mayores.
+累 | 我今天很累。 | Hoy estoy muy cansado.
+里边 | 房间里边有人吗？ | ¿Hay alguien dentro de la habitación?
+楼 | 我住在三楼。 | Vivo en el tercer piso.
+楼上 | 我的房间在楼上。 | Mi habitación está arriba.
+楼下 | 我在楼下等你。 | Te espero abajo.
+路 | 我们坐几路车？ | ¿Qué línea de autobús cogemos?
+路口 | 前面路口左边就是医院。 | En el cruce de delante, a la izquierda, está el hospital.
+路上 | 路上人很多。 | Hay mucha gente por la calle.
+妈 | 妈，我饿了！ | ¡Mamá, tengo hambre!
+马路 | 这条马路很长。 | Esta calle es muy larga.
+马上 | 我马上来！ | ¡Ya voy!
+慢 | 请说慢一点儿。 | Hable más despacio, por favor.
+毛 | 一个苹果五毛钱。 | Una manzana cuesta cinco mao.
+没什么 | 谢谢你！——没什么。 | ¡Gracias! —No es nada.
+没事儿 | 你没事儿吧？ | ¿Estás bien?
+妹 | 这是我妹。 | Esta es mi hermana pequeña.
+门 | 门开着呢。 | La puerta está abierta.
+门口 | 我在学校门口等你。 | Te espero en la puerta del colegio.
+门票 | 门票多少钱？ | ¿Cuánto cuesta la entrada?
+明白 | 你明白了吗？ | ¿Lo has entendido?
+拿 | 你手里拿着什么？ | ¿Qué llevas en la mano?
+奶 | 我早上喝奶。 | Por la mañana bebo leche.
+奶奶 | 我奶奶今年八十岁。 | Mi abuela tiene ochenta años.
+男孩儿 | 那个男孩儿是我儿子。 | Aquel niño es mi hijo.
+男人 | 那个男人是谁？ | ¿Quién es aquel hombre?
+男生 | 我们班有十个男生。 | En nuestra clase hay diez chicos.
+南 | 我家在学校南边。 | Mi casa está al sur del colegio.
+南边 | 南边有一个公园。 | Al sur hay un parque.
+难 | 汉语不太难。 | El chino no es muy difícil.
+女孩儿 | 那个女孩儿很高。 | Aquella chica es muy alta.
+女人 | 那个女人是我们的老师。 | Aquella mujer es nuestra profesora.
+女生 | 我们班女生很多。 | En nuestra clase hay muchas chicas.
+旁边 | 我家旁边有一个超市。 | Al lado de mi casa hay un supermercado.
+跑 | 他跑得{de}很快。 | Él corre muy rápido.
+票 | 你买票了吗？ | ¿Has comprado la entrada?
+起 | 我们一起去吧。 | Vamos juntos.
+起来 | 快起来，八点了！ | ¡Levántate, que son las ocho!
+汽车 | 我坐汽车去上班。 | Voy a trabajar en coche.
+前边 | 前边就是火车站。 | Justo delante está la estación de tren.
+前天 | 前天我生病了。 | Anteayer me puse enfermo.
+钱包 | 我的钱包在哪儿？ | ¿Dónde está mi cartera?
+请假 | 我生病了，要请假。 | Estoy enfermo, tengo que pedir el día.
+请进 | 请进，请坐！ | ¡Pase, siéntese!
+请坐 | 您好，请坐。 | Hola, siéntese, por favor.
+球 | 这是我的新球。 | Esta es mi pelota nueva.
+认真 | 他学习很认真。 | Estudia con mucha aplicación.
+日期 | 今天的日期是几月几号？ | ¿Qué fecha es hoy?
+肉 | 我不吃肉。 | No como carne.
+山 | 那个山很高。 | Esa montaña es muy alta.
+商场 | 我们去商场买衣服吧。 | Vamos al centro comercial a comprar ropa.
+上边 | 书在桌子上边。 | El libro está encima de la mesa.
+上车 | 快上车！ | ¡Sube rápido al coche!
+上次 | 上次我们在哪儿见面？ | ¿Dónde nos vimos la última vez?
+上网 | 我每天晚上上网。 | Me conecto a internet todas las noches.
+身上 | 我身上没有钱。 | No llevo dinero encima.
+身体 | 你身体好吗？ | ¿Qué tal estás de salud?
+生气 | 你别生气！ | ¡No te enfades!
+生日 | 生日快乐！ | ¡Feliz cumpleaños!
+试 | 我可以试一下儿吗？ | ¿Me lo puedo probar?
+是不是 | 你是不是中国人？ | Eres chino, ¿verdad?
+手 | 吃饭前请洗手。 | Lávate las manos antes de comer.
+书包 | 我的书包很重。 | Mi mochila pesa mucho.
+树 | 学校里有很多树。 | En el colegio hay muchos árboles.
+送 | 我送你一本书。 | Te regalo un libro.
+听到 | 我听到了你的电话。 | He oído tu llamada.
+听写 | 明天我们有听写。 | Mañana tenemos dictado.
+图书馆 | 我在图书馆看书。 | Leo en la biblioteca.
+外国 | 我们学校有很多外国学生。 | En nuestro colegio hay muchos estudiantes extranjeros.
+外语 | 你会说什么外语？ | ¿Qué idiomas extranjeros hablas?
+玩儿 | 星期天我们去玩儿吧！ | ¡El domingo vamos a divertirnos!
+网上 | 我在网上买了一本书。 | He comprado un libro por internet.
+网友 | 他是我的网友。 | Es un amigo que conocí por internet.
+忘 | 别忘了！ | ¡No te olvides!
+忘记 | 我忘记他的名字了。 | Se me ha olvidado su nombre.
+洗 | 我在洗衣服。 | Estoy lavando la ropa.
+洗手间 | 请问，洗手间在哪儿？ | Perdone, ¿dónde está el baño?
+西 | 西边有一个大商场。 | Al oeste hay un gran centro comercial.
+西边 | 我家在公园西边。 | Mi casa está al oeste del parque.
+下边 | 猫在床下边。 | El gato está debajo de la cama.
+下车 | 我们在这儿下车。 | Nos bajamos aquí.
+下次 | 下次见！ | ¡Hasta la próxima!
+先 | 你先走吧。 | Ve tú primero.
+小孩儿 | 那个小孩儿很可爱。 | Ese niño es muy mono.
+笑 | 她笑得{de}很好看。 | Tiene una sonrisa muy bonita.
+新年 | 新年快乐！ | ¡Feliz Año Nuevo!
+行 | 明天三点见，行吗？——行！ | Nos vemos mañana a las tres, ¿vale? —¡Vale!
+学院 | 她在外语学院学习。 | Estudia en la Facultad de Lenguas Extranjeras.
+页 | 请打开书，看第十页。 | Abrid el libro por la página diez.
+爷爷 | 我爷爷喜欢喝茶。 | A mi abuelo le gusta beber té.
+一边 | 他一边吃饭一边看手机。 | Come mientras mira el móvil.
+一会儿 | 请等一会儿。 | Espere un momento, por favor.
+一块儿 | 我们一块儿去吧。 | Vamos juntos.
+一起 | 我们一起学习汉语吧。 | Estudiemos chino juntos.
+一下儿 | 你看一下儿这本书。 | Échale un vistazo a este libro.
+一样 | 我们的手机一样。 | Tenemos el mismo móvil.
+用 | 我可以用一下儿你的电脑吗？ | ¿Puedo usar un momento tu ordenador?
+有名 | 这个饭馆很有名。 | Este restaurante es muy famoso.
+有时 | 我有时喝茶，有时喝水。 | A veces bebo té y a veces agua.
+有时候 | 有时候我坐火车去上班。 | A veces voy a trabajar en tren.
+有一些 | 今天有一些冷。 | Hoy hace algo de frío.
+有用 | 这本书很有用。 | Este libro es muy útil.
+右 | 前面路口往右走。 | En el cruce de delante gira a la derecha.
+右边 | 书店在超市右边。 | La librería está a la derecha del supermercado.
+远 | 你家离学校远吗？ | ¿Tu casa está lejos del colegio?
+在家 | 明天我在家。 | Mañana estoy en casa.
+站 | 下一站是北京站。 | La próxima parada es la estación de Pekín.
+找到 | 我找到我的手机了！ | ¡He encontrado mi móvil!
+着 | 他在椅子上坐着。 | Está sentado en la silla.
+真的 | 你真的不去吗？ | ¿De verdad que no vas?
+正 | 我们正吃着饭呢。 | Justo estamos comiendo.
+知识 | 我想学习很多知识。 | Quiero aprender muchas cosas.
+中 | 这是我们班中最高的人。 | Es la persona más alta de nuestra clase.
+中间 | 我坐在他们中间。 | Me siento entre ellos.
+重 | 这个包很重。 | Este bolso pesa mucho.
+重要 | 这个问题很重要。 | Esta cuestión es muy importante.
+准备 | 我在准备考试。 | Estoy preparando el examen.
+子 | 我有一子一女。 | Tengo un hijo y una hija.
+走 | 我们走吧！ | ¡Vámonos!
+走路 | 我每天走路去上班。 | Voy andando al trabajo todos los días.
+最 | 我最喜欢吃饺子。 | Lo que más me gusta comer son los jiaozi.
+最好 | 你最好明天再来。 | Mejor vuelve mañana.
+最后 | 最后一个问题。 | Última pregunta.
+左 | 前面路口往左走。 | En el cruce de delante gira a la izquierda.
+左边 | 医院在银行左边。 | El hospital está a la izquierda del banco.
+坐下 | 请坐下。 | Siéntate, por favor.

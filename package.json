@@ -1,0 +1,35 @@
+{
+  "name": "chino-hsk1",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "dev": "vite",
+    "build": "npm run data && tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "pretest": "npm run data"
+  },
+  "dependencies": {
+    "hanzi-writer": "^3.7.3",
+    "idb-keyval": "^6.3.0",
+    "pinyin-pro": "^3.29.5",
+    "preact": "^10.29.8",
+    "ts-fsrs": "^5.4.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@preact/preset-vite": "^2.10.6",
+    "fake-indexeddb": "^6.2.9",
+    "hanzi-writer-data": "^2.0.1",
+    "typescript": "^7.1.2",
+    "vite": "^6.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^4.1.12"
+  },
+  "license": "MIT",
+  "description": "PWA en español para aprender chino de nivel HSK1"
+}

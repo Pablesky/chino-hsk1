@@ -1,0 +1,546 @@
+# Diccionario original en español para las listas HSK1 (2.0, 3.0-2021 y 3.0-2025).
+# Formato: hanzi | pinyin (sílabas separadas por espacios; 一/不 con cambio de tono) | categoría | tema | significado | clasificador (opcional)
+# Categorías: s. sustantivo · v. verbo · adj. adjetivo · adv. adverbio · pron. pronombre · num. numeral · clas. clasificador
+#             part. partícula · prep. preposición · conj. conjunción · interj. interjección · expr. expresión
+# Contenido original (c) 2026, licencia CC BY 4.0. Las listas de palabras proceden de complete-hsk-vocabulary (MIT).
+爱 | ài | v. | emociones | querer, amar; encantar
+八 | bā | num. | numeros | ocho
+爸爸 | bà ba | s. | familia | papá, padre
+杯子 | bēi zi | s. | casa | vaso, taza | 个
+北京 | Běi jīng | s. | lugares | Pekín (Beijing)
+本 | běn | clas. | gramatica | clasificador de libros y cuadernos
+不 | bù | adv. | gramatica | no (niega verbos y adjetivos)
+不客气 | bú kè qi | expr. | saludos | de nada, no hay de qué
+菜 | cài | s. | comida | plato (de comida); verdura | 个
+茶 | chá | s. | comida | té | 杯
+吃 | chī | v. | comida | comer
+出租车 | chū zū chē | s. | transporte | taxi | 辆
+打电话 | dǎ diàn huà | v. | acciones | llamar por teléfono
+大 | dà | adj. | descripcion | grande; mayor (de edad)
+的 | de | part. | gramatica | partícula de posesión y modificación («de», «-'s»)
+点 | diǎn | clas. | tiempo | en punto (hora); punto
+电脑 | diàn nǎo | s. | casa | ordenador | 台
+电视 | diàn shì | s. | ocio | televisión, tele
+电影 | diàn yǐng | s. | ocio | película; cine | 个
+东西 | dōng xi | s. | compras | cosa, objeto | 个
+都 | dōu | adv. | gramatica | todos, ambos; ya
+读 | dú | v. | estudios | leer (en voz alta); estudiar
+对不起 | duì bu qǐ | expr. | saludos | lo siento, perdón
+多 | duō | adj. | descripcion | mucho, muchos; ¿cuán…? (多大)
+多少 | duō shao | pron. | numeros | ¿cuánto?, ¿cuántos?
+儿子 | ér zi | s. | familia | hijo | 个
+二 | èr | num. | numeros | dos
+饭馆 | fàn guǎn | s. | lugares | restaurante | 家
+飞机 | fēi jī | s. | transporte | avión | 架
+分钟 | fēn zhōng | s. | tiempo | minuto
+高兴 | gāo xìng | adj. | emociones | contento, alegre
+个 | gè | clas. | gramatica | clasificador general (personas y cosas)
+工作 | gōng zuò | s./v. | trabajo | trabajo; trabajar
+狗 | gǒu | s. | animales | perro | 只
+汉语 | Hàn yǔ | s. | estudios | chino (idioma), lengua china
+好 | hǎo | adj. | descripcion | bueno, bien
+喝 | hē | v. | comida | beber
+和 | hé | conj. | gramatica | y, con (entre nombres)
+很 | hěn | adv. | gramatica | muy
+后面 | hòu mian | s. | direcciones | detrás, parte de atrás
+回 | huí | v. | acciones | volver, regresar
+会 | huì | v. | acciones | saber (hacer algo aprendido); poder
+火车站 | huǒ chē zhàn | s. | transporte | estación de tren | 个
+几 | jǐ | pron. | numeros | ¿cuántos? (cantidades pequeñas); algunos
+家 | jiā | s. | casa | casa, hogar, familia | 个
+叫 | jiào | v. | saludos | llamarse; llamar
+今天 | jīn tiān | s. | tiempo | hoy
+九 | jiǔ | num. | numeros | nueve
+开 | kāi | v. | acciones | abrir; conducir; encender
+看 | kàn | v. | acciones | mirar, ver; leer
+看见 | kàn jiàn | v. | acciones | ver (percibir con la vista)
+块 | kuài | clas. | compras | yuan (coloquial); trozo
+来 | lái | v. | acciones | venir
+老师 | lǎo shī | s. | estudios | profesor, profesora | 个
+了 | le | part. | gramatica | partícula de acción terminada o de cambio
+冷 | lěng | adj. | clima | frío
+里 | lǐ | s. | direcciones | dentro, en (el interior de)
+零 | líng | num. | numeros | cero
+六 | liù | num. | numeros | seis
+妈妈 | mā ma | s. | familia | mamá, madre
+吗 | ma | part. | gramatica | partícula de pregunta de sí o no
+买 | mǎi | v. | compras | comprar
+猫 | māo | s. | animales | gato | 只
+没 | méi | adv. | gramatica | no (niega 有 y el pasado)
+没关系 | méi guān xi | expr. | saludos | no pasa nada, no importa
+米饭 | mǐ fàn | s. | comida | arroz (cocido) | 碗
+名字 | míng zi | s. | saludos | nombre | 个
+明天 | míng tiān | s. | tiempo | mañana (el día siguiente)
+哪 | nǎ | pron. | gramatica | ¿cuál?, ¿qué?
+那 | nà | pron. | gramatica | ese, esa, aquel; eso
+呢 | ne | part. | gramatica | partícula: «¿y…?» (pregunta de vuelta)
+能 | néng | v. | acciones | poder (ser capaz, estar permitido)
+你 | nǐ | pron. | personas | tú
+年 | nián | s. | tiempo | año
+女儿 | nǚ ér | s. | familia | hija | 个
+朋友 | péng you | s. | personas | amigo, amiga | 个
+漂亮 | piào liang | adj. | descripcion | guapo, bonito
+苹果 | píng guǒ | s. | comida | manzana | 个
+七 | qī | num. | numeros | siete
+前面 | qián mian | s. | direcciones | delante, parte de delante
+钱 | qián | s. | compras | dinero
+请 | qǐng | v. | saludos | por favor; invitar
+去 | qù | v. | acciones | ir
+热 | rè | adj. | clima | caliente; calor
+人 | rén | s. | personas | persona, gente | 个
+认识 | rèn shi | v. | saludos | conocer (a alguien)
+日 | rì | s. | tiempo | día (del mes); sol
+三 | sān | num. | numeros | tres
+商店 | shāng diàn | s. | compras | tienda | 家
+上 | shàng | s. | direcciones | encima, arriba; anterior
+上午 | shàng wǔ | s. | tiempo | mañana (antes del mediodía)
+少 | shǎo | adj. | descripcion | poco, pocos
+什么 | shén me | pron. | gramatica | ¿qué?
+十 | shí | num. | numeros | diez
+时候 | shí hou | s. | tiempo | momento, cuando (…的时候)
+是 | shì | v. | gramatica | ser
+书 | shū | s. | estudios | libro | 本
+谁 | shéi | pron. | gramatica | ¿quién?
+水 | shuǐ | s. | comida | agua | 杯
+水果 | shuǐ guǒ | s. | comida | fruta
+睡觉 | shuì jiào | v. | casa | dormir
+说话 | shuō huà | v. | acciones | hablar
+四 | sì | num. | numeros | cuatro
+岁 | suì | clas. | numeros | años (de edad)
+他 | tā | pron. | personas | él
+她 | tā | pron. | personas | ella
+太 | tài | adv. | gramatica | demasiado; muy (太…了)
+天气 | tiān qì | s. | clima | tiempo (meteorológico)
+听 | tīng | v. | acciones | escuchar, oír
+同学 | tóng xué | s. | estudios | compañero de clase | 个
+喂 | wèi | interj. | saludos | ¡diga!, ¿sí? (al teléfono; también se oye wéi)
+我 | wǒ | pron. | personas | yo
+我们 | wǒ men | pron. | personas | nosotros, nosotras
+五 | wǔ | num. | numeros | cinco
+喜欢 | xǐ huan | v. | emociones | gustar
+下 | xià | s. | direcciones | debajo, abajo; siguiente
+下午 | xià wǔ | s. | tiempo | tarde (después del mediodía)
+下雨 | xià yǔ | v. | clima | llover
+先生 | xiān sheng | s. | personas | señor; marido | 位
+现在 | xiàn zài | s. | tiempo | ahora
+想 | xiǎng | v. | emociones | querer (hacer algo); pensar; echar de menos
+小 | xiǎo | adj. | descripcion | pequeño
+小姐 | xiǎo jie | s. | personas | señorita | 位
+些 | xiē | clas. | gramatica | algunos, unos cuantos (这些, 那些)
+写 | xiě | v. | estudios | escribir
+谢谢 | xiè xie | expr. | saludos | gracias
+星期 | xīng qī | s. | tiempo | semana; día de la semana (星期一 = lunes)
+学生 | xué sheng | s. | estudios | estudiante, alumno | 个
+学习 | xué xí | v. | estudios | estudiar, aprender
+学校 | xué xiào | s. | estudios | colegio, escuela | 个
+一 | yī | num. | numeros | uno
+衣服 | yī fu | s. | compras | ropa | 件
+医生 | yī shēng | s. | salud | médico, médica | 个
+医院 | yī yuàn | s. | salud | hospital | 家
+椅子 | yǐ zi | s. | casa | silla | 把
+有 | yǒu | v. | gramatica | tener; haber (hay)
+月 | yuè | s. | tiempo | mes; luna
+再见 | zài jiàn | expr. | saludos | adiós, hasta luego
+在 | zài | v./prep. | gramatica | estar (en un lugar); en
+怎么 | zěn me | pron. | gramatica | ¿cómo?
+怎么样 | zěn me yàng | pron. | gramatica | ¿qué tal?
+这 | zhè | pron. | gramatica | este, esta; esto
+中国 | Zhōng guó | s. | lugares | China
+中午 | zhōng wǔ | s. | tiempo | mediodía
+住 | zhù | v. | casa | vivir (residir)
+桌子 | zhuō zi | s. | casa | mesa | 张
+字 | zì | s. | estudios | carácter (escrito), letra | 个
+昨天 | zuó tiān | s. | tiempo | ayer
+坐 | zuò | v. | transporte | sentarse; ir en (transporte)
+做 | zuò | v. | acciones | hacer
+吧 | ba | part. | gramatica | partícula de sugerencia («…, ¿no?», «vamos a…»)
+白天 | bái tiān | s. | tiempo | de día, durante el día
+百 | bǎi | num. | numeros | cien
+半 | bàn | num. | numeros | medio, mitad; y media
+包子 | bāo zi | s. | comida | bollo relleno al vapor (baozi) | 个
+边 | biān | s. | direcciones | lado (这边, 那边)
+便宜 | pián yi | adj. | compras | barato
+病 | bìng | s. | salud | enfermedad
+不要 | bú yào | adv. | gramatica | no (+ verbo): ¡no hagas…!; no querer
+唱 | chàng | v. | ocio | cantar
+超市 | chāo shì | s. | compras | supermercado | 家
+车 | chē | s. | transporte | coche, vehículo | 辆
+穿 | chuān | v. | compras | ponerse, llevar puesto (ropa)
+大家 | dà jiā | pron. | personas | todos, todo el mundo
+大学 | dà xué | s. | estudios | universidad | 所
+大学生 | dà xué shēng | s. | estudios | estudiante universitario | 个
+到 | dào | v. | acciones | llegar (a); hasta
+弟弟 | dì di | s. | familia | hermano menor | 个
+第 | dì | part. | numeros | prefijo de ordinal (第一 = primero)
+电话 | diàn huà | s. | casa | teléfono; llamada
+电影院 | diàn yǐng yuàn | s. | ocio | cine (sala) | 家
+店 | diàn | s. | compras | tienda | 家
+读书 | dú shū | v. | estudios | leer (libros); estudiar
+对 | duì | adj. | gramatica | correcto, cierto; hacia, para
+饭 | fàn | s. | comida | comida; arroz cocido
+饭店 | fàn diàn | s. | lugares | restaurante; hotel | 家
+房间 | fáng jiān | s. | casa | habitación | 个
+非常 | fēi cháng | adv. | gramatica | muy, muchísimo
+分 | fēn | clas. | tiempo | minuto; céntimo (fen); dividir
+哥哥 | gē ge | s. | familia | hermano mayor | 个
+歌 | gē | s. | ocio | canción | 首
+给 | gěi | v./prep. | acciones | dar; para, a (alguien)
+公司 | gōng sī | s. | trabajo | empresa | 家
+贵 | guì | adj. | compras | caro
+国 | guó | s. | lugares | país
+还 | hái | adv. | gramatica | todavía; además
+孩子 | hái zi | s. | familia | niño, niña; hijo | 个
+汉字 | Hàn zì | s. | estudios | carácter chino (hanzi) | 个
+好吃 | hǎo chī | adj. | comida | rico, sabroso
+好看 | hǎo kàn | adj. | descripcion | bonito, guapo; interesante (película, libro)
+好听 | hǎo tīng | adj. | descripcion | agradable de oír, bonito (sonido)
+好玩儿 | hǎo wán r | adj. | ocio | divertido
+号 | hào | s. | tiempo | día del mes; número
+后 | hòu | s. | direcciones | detrás; después
+火车 | huǒ chē | s. | transporte | tren | 列
+鸡蛋 | jī dàn | s. | comida | huevo (de gallina) | 个
+家人 | jiā rén | s. | familia | familiares, familia
+见 | jiàn | v. | acciones | ver; verse con (alguien)
+件 | jiàn | clas. | compras | clasificador de ropa y asuntos
+饺子 | jiǎo zi | s. | comida | empanadilla china (jiaozi) | 个
+姐姐 | jiě jie | s. | familia | hermana mayor | 个
+今年 | jīn nián | s. | tiempo | este año
+觉得 | jué de | v. | emociones | parecer (a uno), creer, sentir
+开车 | kāi chē | v. | transporte | conducir (un coche)
+看病 | kàn bìng | v. | salud | ir al médico; atender a un paciente
+可以 | kě yǐ | v. | acciones | poder (permiso); estar bien
+课 | kè | s. | estudios | clase, lección | 节
+口 | kǒu | s. | familia | boca; clasificador de miembros de la familia
+两 | liǎng | num. | numeros | dos (con clasificador: 两个)
+卖 | mài | v. | compras | vender
+忙 | máng | adj. | trabajo | ocupado, atareado
+没有 | méi yǒu | v. | gramatica | no tener; no haber; no (en pasado)
+妹妹 | mèi mei | s. | familia | hermana menor | 个
+们 | men | part. | gramatica | sufijo de plural (我们, 你们)
+面包 | miàn bāo | s. | comida | pan | 个
+面条儿 | miàn tiáo r | s. | comida | fideos | 碗
+明年 | míng nián | s. | tiempo | el año que viene
+哪儿 | nǎ r | pron. | direcciones | ¿dónde?
+哪里 | nǎ lǐ | pron. | direcciones | ¿dónde?
+哪些 | nǎ xiē | pron. | gramatica | ¿cuáles?
+那边 | nà bian | pron. | direcciones | allí, por allí
+那儿 | nà r | pron. | direcciones | allí, ahí
+那里 | nà li | pron. | direcciones | allí, ahí
+那些 | nà xiē | pron. | gramatica | esos, aquellos
+男 | nán | adj. | personas | masculino, hombre
+男朋友 | nán péng you | s. | personas | novio | 个
+你们 | nǐ men | pron. | personas | vosotros, vosotras
+您 | nín | pron. | personas | usted
+牛奶 | niú nǎi | s. | comida | leche | 杯
+女 | nǚ | adj. | personas | femenino, mujer
+女朋友 | nǚ péng you | s. | personas | novia | 个
+女士 | nǚ shì | s. | personas | señora | 位
+起床 | qǐ chuáng | v. | casa | levantarse (de la cama)
+千 | qiān | num. | numeros | mil
+前 | qián | s. | direcciones | delante; antes
+请问 | qǐng wèn | expr. | saludos | perdone, ¿podría preguntarle…?
+去年 | qù nián | s. | tiempo | el año pasado
+上班 | shàng bān | v. | trabajo | ir a trabajar, entrar a trabajar
+上课 | shàng kè | v. | estudios | empezar la clase; ir a clase
+上学 | shàng xué | v. | estudios | ir al colegio
+生病 | shēng bìng | v. | salud | ponerse enfermo
+时间 | shí jiān | s. | tiempo | tiempo (cronológico)
+事 | shì | s. | trabajo | asunto, cosa (que hacer) | 件
+手机 | shǒu jī | s. | casa | móvil (teléfono) | 个
+书店 | shū diàn | s. | compras | librería | 家
+睡 | shuì | v. | casa | dormir
+说 | shuō | v. | acciones | decir, hablar
+他们 | tā men | pron. | personas | ellos
+它 | tā | pron. | personas | ello (cosa o animal)
+它们 | tā men | pron. | personas | ellos, ellas (cosas o animales)
+她们 | tā men | pron. | personas | ellas
+天 | tiān | s. | tiempo | día; cielo
+听见 | tīng jiàn | v. | acciones | oír (percibir)
+外 | wài | s. | direcciones | fuera, exterior
+外边 | wài bian | s. | direcciones | fuera, afuera
+玩 | wán | v. | ocio | jugar, divertirse
+晚 | wǎn | adj. | tiempo | tarde; noche
+晚饭 | wǎn fàn | s. | comida | cena | 顿
+晚上 | wǎn shang | s. | tiempo | noche
+问 | wèn | v. | acciones | preguntar
+问题 | wèn tí | s. | estudios | pregunta; problema | 个
+午饭 | wǔ fàn | s. | comida | comida (del mediodía), almuerzo | 顿
+下班 | xià bān | v. | trabajo | salir del trabajo
+下课 | xià kè | v. | estudios | terminar la clase
+小朋友 | xiǎo péng you | s. | personas | niño, niña (dicho con cariño)
+小时 | xiǎo shí | s. | tiempo | hora (duración) | 个
+小学 | xiǎo xué | s. | estudios | colegio de primaria | 所
+小学生 | xiǎo xué shēng | s. | estudios | alumno de primaria | 个
+新 | xīn | adj. | descripcion | nuevo
+星期日 | xīng qī rì | s. | tiempo | domingo
+星期天 | xīng qī tiān | s. | tiempo | domingo
+休息 | xiū xi | v. | trabajo | descansar
+学 | xué | v. | estudios | aprender, estudiar
+雪 | xuě | s. | clima | nieve
+要 | yào | v. | acciones | querer; necesitar; ir a (futuro)
+也 | yě | adv. | gramatica | también
+一半 | yí bàn | num. | numeros | la mitad
+一点儿 | yì diǎn r | num. | numeros | un poco
+一些 | yì xiē | num. | numeros | algunos, unos cuantos
+有的 | yǒu de | pron. | gramatica | algunos (有的人…)
+有点儿 | yǒu diǎn r | adv. | gramatica | un poco (algo negativo: 有点儿冷)
+有些 | yǒu xiē | pron. | gramatica | algunos; un poco
+雨 | yǔ | s. | clima | lluvia
+元 | yuán | clas. | compras | yuan (moneda china)
+再 | zài | adv. | gramatica | otra vez, de nuevo
+早 | zǎo | adj. | tiempo | temprano; ¡buenos días!
+早饭 | zǎo fàn | s. | comida | desayuno | 顿
+早上 | zǎo shang | s. | tiempo | por la mañana (temprano)
+找 | zhǎo | v. | acciones | buscar; encontrar
+这边 | zhè biān | pron. | direcciones | aquí, por aquí
+这儿 | zhè r | pron. | direcciones | aquí
+这里 | zhè lǐ | pron. | direcciones | aquí
+这些 | zhè xiē | pron. | gramatica | estos, estas
+真 | zhēn | adv. | gramatica | de verdad, realmente
+正在 | zhèng zài | adv. | gramatica | estar + gerundio (acción en curso)
+知道 | zhī dào | v. | acciones | saber (un dato)
+只 | zhī | clas. | animales | clasificador de animales (一只猫); como adverbio zhǐ = solo
+中文 | Zhōng wén | s. | estudios | chino (lengua y escritura)
+中学 | zhōng xué | s. | estudios | instituto (secundaria) | 所
+中学生 | zhōng xué shēng | s. | estudios | alumno de secundaria | 个
+做饭 | zuò fàn | v. | casa | cocinar, hacer la comida
+爱好 | ài hào | s. | ocio | afición, hobby | 个
+爸 | bà | s. | familia | papá
+白 | bái | adj. | descripcion | blanco
+班 | bān | s. | estudios | clase, grupo (de alumnos) | 个
+半年 | bàn nián | s. | tiempo | medio año
+半天 | bàn tiān | s. | tiempo | medio día; un buen rato
+帮 | bāng | v. | acciones | ayudar
+帮忙 | bāng máng | v. | acciones | echar una mano, ayudar
+包 | bāo | s. | compras | bolso, bolsa; envolver | 个
+杯 | bēi | clas. | comida | vaso, taza (一杯茶)
+北 | běi | s. | direcciones | norte
+北边 | běi biān | s. | direcciones | (el) norte, lado norte
+本子 | běn zi | s. | estudios | cuaderno | 个
+比 | bǐ | prep. | gramatica | que (en comparaciones: A 比 B 大)
+别 | bié | adv. | gramatica | no (+ verbo): ¡no hagas…!
+别的 | bié de | pron. | gramatica | otro, otra cosa
+别人 | bié ren | pron. | personas | los demás, otras personas
+病人 | bìng rén | s. | salud | enfermo, paciente | 个
+不大 | bú dà | adv. | gramatica | no muy, no mucho
+不对 | bú duì | adj. | gramatica | incorrecto; no es así
+不用 | bú yòng | adv. | gramatica | no hace falta
+差 | chà | v. | tiempo | faltar (差五分八点 = las ocho menos cinco); malo
+常 | cháng | adv. | gramatica | a menudo
+常常 | cháng cháng | adv. | gramatica | a menudo, con frecuencia
+唱歌 | chàng gē | v. | ocio | cantar (canciones)
+车票 | chē piào | s. | transporte | billete (de tren o autobús) | 张
+车上 | chē shang | s. | transporte | en el coche, a bordo
+车站 | chē zhàn | s. | transporte | estación, parada | 个
+吃饭 | chī fàn | v. | comida | comer
+出 | chū | v. | acciones | salir
+出来 | chū lái | v. | acciones | salir (hacia aquí)
+出去 | chū qù | v. | acciones | salir (hacia fuera)
+床 | chuáng | s. | casa | cama | 张
+次 | cì | clas. | numeros | vez (一次 = una vez)
+从 | cóng | prep. | gramatica | desde, de
+错 | cuò | adj. | gramatica | incorrecto, equivocado; error
+打 | dǎ | v. | acciones | pegar; jugar (a pelota); hacer (una llamada)
+打车 | dǎ chē | v. | transporte | coger un taxi
+打开 | dǎ kāi | v. | acciones | abrir; encender
+打球 | dǎ qiú | v. | ocio | jugar a la pelota
+地 | dì | s. | lugares | suelo, tierra (como partícula se lee de)
+地点 | dì diǎn | s. | lugares | lugar, sitio | 个
+地方 | dì fang | s. | lugares | sitio, lugar | 个
+地上 | dì shang | s. | direcciones | en el suelo
+地图 | dì tú | s. | lugares | mapa | 张
+得到 | dé dào | v. | acciones | conseguir, obtener
+等 | děng | v. | acciones | esperar
+弟 | dì | s. | familia | hermano menor
+第二 | dì èr | num. | numeros | segundo
+电 | diàn | s. | casa | electricidad
+电视机 | diàn shì jī | s. | casa | televisor | 台
+东 | dōng | s. | direcciones | este (punto cardinal)
+东边 | dōng bian | s. | direcciones | (el) este, lado este
+动 | dòng | v. | acciones | moverse
+动作 | dòng zuò | s. | acciones | movimiento, gesto | 个
+饿 | è | adj. | comida | tener hambre, hambriento
+房子 | fáng zi | s. | casa | casa, vivienda | 套
+放 | fàng | v. | acciones | poner, dejar
+放假 | fàng jià | v. | estudios | tener vacaciones
+放学 | fàng xué | v. | estudios | salir del colegio (al acabar las clases)
+飞 | fēi | v. | transporte | volar
+风 | fēng | s. | clima | viento
+干 | gàn | v. | acciones | hacer (coloquial)
+干净 | gān jìng | adj. | descripcion | limpio
+干什么 | gàn shén me | expr. | acciones | ¿qué haces?, ¿para qué?
+高 | gāo | adj. | descripcion | alto
+告诉 | gào su | v. | acciones | decir (a alguien), contar
+哥 | gē | s. | familia | hermano mayor
+跟 | gēn | prep. | gramatica | con; seguir
+工人 | gōng rén | s. | trabajo | obrero, trabajador | 个
+关 | guān | v. | acciones | cerrar; apagar
+关上 | guān shàng | v. | acciones | cerrar (puerta, ventana)
+国家 | guó jiā | s. | lugares | país, Estado | 个
+国外 | guó wài | s. | lugares | el extranjero
+过 | guò | v. | acciones | pasar; celebrar (fiesta)
+还是 | hái shi | conj. | gramatica | ¿o…? (en preguntas); todavía
+还有 | hái yǒu | conj. | gramatica | además; todavía queda
+后边 | hòu bian | s. | direcciones | detrás, la parte de atrás
+后天 | hòu tiān | s. | tiempo | pasado mañana
+花 | huā | s./v. | ocio | flor; gastar (dinero, tiempo) | 朵
+话 | huà | s. | acciones | palabras, lo que se dice | 句
+坏 | huài | adj. | descripcion | malo; estropeado, roto
+回答 | huí dá | v. | estudios | contestar, responder
+回到 | huí dào | v. | acciones | volver a (un sitio)
+回家 | huí jiā | v. | casa | volver a casa
+回来 | huí lai | v. | acciones | volver (hacia aquí)
+回去 | huí qu | v. | acciones | volver (hacia allí)
+机场 | jī chǎng | s. | transporte | aeropuerto | 个
+机票 | jī piào | s. | transporte | billete de avión | 张
+记 | jì | v. | estudios | apuntar; recordar
+记得 | jì de | v. | estudios | acordarse de
+记住 | jì zhu | v. | estudios | memorizar, no olvidar
+家里 | jiā li | s. | casa | en casa
+间 | jiān | clas. | casa | clasificador de habitaciones
+见面 | jiàn miàn | v. | acciones | verse, quedar (con alguien)
+教 | jiāo | v. | estudios | enseñar
+教学楼 | jiào xué lóu | s. | estudios | edificio de aulas | 座
+介绍 | jiè shào | v. | saludos | presentar (a alguien)
+姐 | jiě | s. | familia | hermana mayor
+进 | jìn | v. | acciones | entrar
+进来 | jìn lái | v. | acciones | entrar (hacia aquí)
+进去 | jìn qù | v. | acciones | entrar (hacia allí)
+就 | jiù | adv. | gramatica | justo; enseguida; precisamente
+开会 | kāi huì | v. | trabajo | tener una reunión
+开玩笑 | kāi wán xiào | v. | ocio | bromear, gastar una broma
+看到 | kàn dào | v. | acciones | ver (llegar a ver)
+考 | kǎo | v. | estudios | examinar(se)
+考试 | kǎo shì | s./v. | estudios | examen; examinarse | 次
+渴 | kě | adj. | comida | tener sed, sediento
+课本 | kè běn | s. | estudios | libro de texto | 本
+课文 | kè wén | s. | estudios | texto (de la lección) | 篇
+快 | kuài | adj. | descripcion | rápido; pronto
+来到 | lái dào | v. | acciones | llegar a
+老 | lǎo | adj. | descripcion | viejo, mayor
+老人 | lǎo rén | s. | personas | persona mayor, anciano | 位
+累 | lèi | adj. | salud | cansado
+里边 | lǐ bian | s. | direcciones | dentro, el interior
+楼 | lóu | s. | casa | edificio; planta (piso) | 座
+楼上 | lóu shàng | s. | casa | arriba (en el piso de arriba)
+楼下 | lóu xià | s. | casa | abajo (en el piso de abajo)
+路 | lù | s. | transporte | camino, calle; línea (de autobús) | 条
+路口 | lù kǒu | s. | transporte | cruce | 个
+路上 | lù shang | s. | transporte | por el camino
+妈 | mā | s. | familia | mamá
+马路 | mǎ lù | s. | transporte | calle, carretera | 条
+马上 | mǎ shàng | adv. | tiempo | enseguida, ahora mismo
+慢 | màn | adj. | descripcion | lento, despacio
+毛 | máo | clas. | compras | mao (décima parte del yuan); pelo
+没什么 | méi shén me | expr. | saludos | no es nada, no pasa nada
+没事儿 | méi shì r | expr. | saludos | no pasa nada; estar libre
+妹 | mèi | s. | familia | hermana menor
+门 | mén | s. | casa | puerta | 个
+门口 | mén kǒu | s. | casa | entrada, puerta
+门票 | mén piào | s. | ocio | entrada (de museo, parque…) | 张
+明白 | míng bai | v. | estudios | entender; claro
+拿 | ná | v. | acciones | coger, llevar (en la mano)
+奶 | nǎi | s. | comida | leche
+奶奶 | nǎi nai | s. | familia | abuela (paterna)
+男孩儿 | nán hái r | s. | personas | chico, niño | 个
+男人 | nán rén | s. | personas | hombre | 个
+男生 | nán shēng | s. | estudios | chico, alumno | 个
+南 | nán | s. | direcciones | sur
+南边 | nán bian | s. | direcciones | (el) sur, lado sur
+难 | nán | adj. | descripcion | difícil
+女孩儿 | nǚ hái r | s. | personas | chica, niña | 个
+女人 | nǚ rén | s. | personas | mujer | 个
+女生 | nǚ shēng | s. | estudios | chica, alumna | 个
+旁边 | páng biān | s. | direcciones | al lado
+跑 | pǎo | v. | acciones | correr
+票 | piào | s. | transporte | billete, entrada | 张
+起 | qǐ | v. | acciones | levantarse
+起来 | qǐ lai | v. | acciones | levantarse; (tras verbo) empezar a
+汽车 | qì chē | s. | transporte | coche, automóvil | 辆
+前边 | qián bian | s. | direcciones | delante, la parte de delante
+前天 | qián tiān | s. | tiempo | anteayer
+钱包 | qián bāo | s. | compras | cartera, monedero | 个
+请假 | qǐng jià | v. | trabajo | pedir permiso (para faltar)
+请进 | qǐng jìn | expr. | saludos | pase, adelante
+请坐 | qǐng zuò | expr. | saludos | siéntese, por favor
+球 | qiú | s. | ocio | pelota, balón | 个
+认真 | rèn zhēn | adj. | estudios | serio, aplicado
+日期 | rì qī | s. | tiempo | fecha | 个
+肉 | ròu | s. | comida | carne | 块
+山 | shān | s. | lugares | montaña | 座
+商场 | shāng chǎng | s. | compras | centro comercial | 家
+上边 | shàng bian | s. | direcciones | arriba, encima
+上车 | shàng chē | v. | transporte | subir (al coche, autobús…)
+上次 | shàng cì | s. | tiempo | la última vez
+上网 | shàng wǎng | v. | ocio | conectarse a internet
+身上 | shēn shang | s. | salud | encima (de uno), en el cuerpo
+身体 | shēn tǐ | s. | salud | cuerpo; salud
+生气 | shēng qì | v. | emociones | enfadarse
+生日 | shēng rì | s. | tiempo | cumpleaños | 个
+试 | shì | v. | acciones | probar, intentar
+是不是 | shì bu shì | expr. | gramatica | ¿es así o no?, ¿verdad?
+手 | shǒu | s. | salud | mano | 只
+书包 | shū bāo | s. | estudios | mochila (del colegio) | 个
+树 | shù | s. | lugares | árbol | 棵
+送 | sòng | v. | acciones | regalar; llevar (a alguien)
+听到 | tīng dào | v. | acciones | oír
+听写 | tīng xiě | s./v. | estudios | dictado; hacer un dictado
+图书馆 | tú shū guǎn | s. | estudios | biblioteca | 个
+外国 | wài guó | s. | lugares | (país) extranjero
+外语 | wài yǔ | s. | estudios | lengua extranjera | 门
+玩儿 | wán r | v. | ocio | jugar, divertirse, pasarlo bien
+网上 | wǎng shàng | s. | ocio | en internet
+网友 | wǎng yǒu | s. | personas | amigo de internet; internauta | 个
+忘 | wàng | v. | acciones | olvidar
+忘记 | wàng jì | v. | acciones | olvidar, olvidarse de
+洗 | xǐ | v. | casa | lavar
+洗手间 | xǐ shǒu jiān | s. | lugares | aseo, baño | 个
+西 | xī | s. | direcciones | oeste
+西边 | xī biān | s. | direcciones | (el) oeste, lado oeste
+下边 | xià bian | s. | direcciones | abajo, debajo
+下车 | xià chē | v. | transporte | bajar (del coche, autobús…)
+下次 | xià cì | s. | tiempo | la próxima vez
+先 | xiān | adv. | tiempo | primero, antes
+小孩儿 | xiǎo hái r | s. | personas | niño, niña | 个
+笑 | xiào | v. | emociones | reír; sonreír
+新年 | xīn nián | s. | tiempo | Año Nuevo
+行 | xíng | adj. | gramatica | vale, de acuerdo; valer
+学院 | xué yuàn | s. | estudios | facultad, escuela superior | 个
+页 | yè | clas. | estudios | página
+爷爷 | yé ye | s. | familia | abuelo (paterno)
+一边 | yì biān | adv. | gramatica | un lado; 一边…一边… = mientras
+一会儿 | yí huì r | s. | tiempo | un momento, un rato
+一块儿 | yí kuài r | adv. | gramatica | juntos
+一起 | yì qǐ | adv. | gramatica | juntos
+一下儿 | yí xià r | clas. | gramatica | un momento, un poco (看一下儿 = echar un vistazo)
+一样 | yí yàng | adj. | descripcion | igual, lo mismo
+用 | yòng | v. | acciones | usar
+有名 | yǒu míng | adj. | descripcion | famoso
+有时 | yǒu shí | adv. | tiempo | a veces
+有时候 | yǒu shí hou | adv. | tiempo | a veces
+有一些 | yǒu yì xiē | adv. | gramatica | un poco, algo; hay algunos
+有用 | yǒu yòng | adj. | descripcion | útil
+右 | yòu | s. | direcciones | derecha
+右边 | yòu bian | s. | direcciones | (a la) derecha
+远 | yuǎn | adj. | direcciones | lejos, lejano
+在家 | zài jiā | v. | casa | estar en casa
+站 | zhàn | s./v. | transporte | estación, parada; estar de pie | 个
+找到 | zhǎo dào | v. | acciones | encontrar
+着 | zhe | part. | gramatica | partícula de estado continuo (坐着 = sentado)
+真的 | zhēn de | adv. | gramatica | de verdad
+正 | zhèng | adv. | gramatica | justo, precisamente; recto
+知识 | zhī shi | s. | estudios | conocimientos
+中 | zhōng | s. | direcciones | en medio, centro; en (dentro de)
+中间 | zhōng jiān | s. | direcciones | en medio, entre
+重 | zhòng | adj. | descripcion | pesado
+重要 | zhòng yào | adj. | descripcion | importante
+准备 | zhǔn bèi | v. | acciones | preparar; pensar (hacer algo)
+子 | zǐ | s. | familia | hijo; (como sufijo se lee zi: 桌子)
+走 | zǒu | v. | acciones | andar, caminar; irse
+走路 | zǒu lù | v. | transporte | ir andando, caminar
+最 | zuì | adv. | gramatica | el más, lo más
+最好 | zuì hǎo | adv. | gramatica | lo mejor; mejor (será que…)
+最后 | zuì hòu | adv. | tiempo | al final, por último
+左 | zuǒ | s. | direcciones | izquierda
+左边 | zuǒ bian | s. | direcciones | (a la) izquierda
+坐下 | zuò xia | v. | acciones | sentarse
