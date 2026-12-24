@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 // @ts-expect-error plain JS helper
 import { COURSES as COURSE_META, loadWords, loadSource, checkWordPinyin, isHan, ROOT, stripTones } from '../scripts/lib-data.mjs';
@@ -13,7 +13,7 @@ import syllables from '../src/data/gen/syllables.json';
 import type { Word } from '../src/lib/types';
 
 const W = words as unknown as Record<string, Word>;
-const strokeFile = (ch: string) => join(ROOT, 'public', 'strokes', ch.codePointAt(0)!.toString(16) + '.json');
+const STROKES = JSON.parse(readFileSync(join(ROOT, 'public', 'strokes.json'), 'utf8')) as Record<string, { strokes: string[]; medians: number[][][] }>;
 const TONE_RE = /^[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+$/;
 
 describe('word data', () => {
@@ -139,9 +139,9 @@ describe('characters', () => {
     for (const c of courses) c.chars.forEach((ch) => chars.add(ch));
     for (const w of Object.values(W)) for (const s of w.sentences ?? []) for (const ch of s.zh) if (isHan(ch)) chars.add(ch);
     for (const d of dialogues) for (const l of d.lines) for (const ch of l.zh) if (isHan(ch)) chars.add(ch);
-    const missing = [...chars].filter((ch) => !existsSync(strokeFile(ch)));
+    const missing = [...chars].filter((ch) => !STROKES[ch]);
     expect(missing).toEqual([]);
-    const sample = JSON.parse(readFileSync(strokeFile('爱'), 'utf8'));
+    const sample = STROKES['爱'];
     expect(sample.strokes.length).toBe(10);
     expect(sample.medians.length).toBe(10);
   });

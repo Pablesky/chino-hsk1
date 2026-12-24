@@ -8,10 +8,9 @@ import { buildSentences, POLY } from './lib-sentences.mjs';
 
 const require = createRequire(import.meta.url);
 const OUT = join(ROOT, 'src', 'data', 'gen');
-const STROKES = join(ROOT, 'public', 'strokes');
+const STROKES = join(ROOT, 'public', 'strokes.json');
 mkdirSync(OUT, { recursive: true });
-rmSync(STROKES, { recursive: true, force: true });
-mkdirSync(STROKES, { recursive: true });
+rmSync(join(ROOT, 'public', 'strokes'), { recursive: true, force: true }); // old per-character layout
 
 const words = loadWords();
 const extras = loadWords('extra-words.txt');
@@ -62,17 +61,20 @@ for (const ch of candidates) {
   (syll[base] ??= {});
   if (!syll[base][t]) syll[base][t] = ch;
 }
-for (const s of Object.values(syll)) for (const ch of Object.values(s)) strokeChars.add(ch);
 
 // 5. Stroke data (Make Me a Hanzi via hanzi-writer-data).
 const hwdDir = join(ROOT, 'node_modules', 'hanzi-writer-data');
+// One bundle instead of one file per character: the service worker precaches files one by one,
+// and hundreds of small requests make the first offline install take minutes on a phone.
 let missingStrokes = [];
-for (const ch of strokeChars) {
+const bundle = {};
+for (const ch of [...strokeChars].sort()) {
   const f = join(hwdDir, ch + '.json');
   if (!existsSync(f)) { missingStrokes.push(ch); continue; }
-  const hex = ch.codePointAt(0).toString(16);
-  writeFileSync(join(STROKES, hex + '.json'), readFileSync(f));
+  const d = JSON.parse(readFileSync(f, 'utf8'));
+  bundle[ch] = { strokes: d.strokes, medians: d.medians, radStrokes: d.radStrokes };
 }
+writeFileSync(STROKES, JSON.stringify(bundle));
 for (const ch of Object.keys(chars)) chars[ch].strokes = !missingStrokes.includes(ch);
 if (missingStrokes.some((c) => chars[c])) problems.push('Sin trazos: ' + missingStrokes.filter((c) => chars[c]).join(''));
 

@@ -3,6 +3,7 @@ dist/
 dev-dist/
 src/data/gen/
 public/strokes/
+public/strokes.json
 test-results/
 playwright-report/
 docs/e2e-backup.json

@@ -6,12 +6,17 @@ import { dayKey } from '../lib/date';
 import { speak } from '../lib/speech';
 import { Pinyin, TopBar, WordSheet } from '../components/ui';
 
-/** Loads stroke data bundled in /strokes (precached by the service worker, so it works offline). */
+/** Stroke data for every character the app uses, in one bundle precached by the service worker (works offline). */
+let bundle: Promise<Record<string, unknown>> | null = null;
 export function loadStrokes(ch: string): Promise<unknown> {
-  const url = new URL(`strokes/${ch.codePointAt(0)!.toString(16)}.json`, document.baseURI).href;
-  return fetch(url).then((r) => {
+  bundle ??= fetch(new URL('strokes.json', document.baseURI).href).then((r) => {
     if (!r.ok) throw new Error('Sin datos de trazos');
     return r.json();
+  });
+  bundle.catch(() => { bundle = null; });
+  return bundle.then((b) => {
+    if (!b[ch]) throw new Error('Sin datos de trazos');
+    return b[ch];
   });
 }
 

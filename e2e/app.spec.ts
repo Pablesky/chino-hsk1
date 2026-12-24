@@ -18,14 +18,16 @@ test('Chino HSK1 at an Android phone viewport', async ({ page, context, baseURL 
   await page.goto(baseURL!);
   await expect(page.getByRole('heading', { name: /Chino HSK1/ })).toBeVisible();
 
-  // Manifest and service worker are served relative to the app path.
+  // Manifest and service worker are served relative to the app path; the offline install finishes quickly.
   const manifestHref = await page.evaluate(() => document.querySelector('link[rel=manifest]')?.getAttribute('href'));
   expect(manifestHref).toBe('./manifest.webmanifest');
   const manifest = await (await page.request.get(new URL('manifest.webmanifest', baseURL).href)).json();
   expect(manifest.name).toBe('Chino HSK1');
   expect(manifest.display).toBe('standalone');
   expect(manifest.icons.some((i: { purpose?: string }) => i.purpose === 'maskable')).toBe(true);
+  const t0 = Date.now();
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });
+  console.log(`Service worker activo en ${Date.now() - t0} ms`);
   const swScope = await page.evaluate(async () => (await navigator.serviceWorker.getRegistration())?.scope);
   expect(swScope).toBe(new URL('./', baseURL).href);
   await shot(page, '01-inicio');
@@ -53,7 +55,7 @@ test('Chino HSK1 at an Android phone viewport', async ({ page, context, baseURL 
   await go(page, '#/caracteres/八');
   await page.getByTestId('start-quiz').click();
   const box = (await page.getByTestId('writer').boundingBox())!;
-  const data = await page.evaluate(async () => (await fetch('strokes/516b.json')).json());
+  const data = await page.evaluate(async () => (await (await fetch('strokes.json')).json())['八']);
   const pad = 14;
   const size = box.width - 2; // inner size (1px border)
   const scale = (size - 2 * pad) / 1024;

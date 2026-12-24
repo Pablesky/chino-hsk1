@@ -41,7 +41,7 @@ npm test           # pruebas unitarias (Vitest)
 npx playwright install chromium && npm run e2e   # prueba de extremo a extremo a 412×915
 ```
 
-`npm run build` ejecuta antes `scripts/build-data.mjs`, que lee `data/*.txt` y las listas de `data/source/`, valida todo el pinyin con pinyin-pro y genera `src/data/gen/` y `public/strokes/`.
+`npm run build` ejecuta antes `scripts/build-data.mjs`, que lee `data/*.txt` y las listas de `data/source/`, valida todo el pinyin con pinyin-pro y genera `src/data/gen/` y `public/strokes.json`.
 
 ## Instalarla en Android (cuando esté publicada)
 
